@@ -111,17 +111,6 @@ Rscript code/data_acquisition/download_ilostat.R
 
 Live provider revisions may differ from the archived research vintages. The optional extraction scripts do not reconstruct every intermediate transformation for all providers.
 
-## Figures
-
-Figure filenames match their numbering in the manuscript, including the appendix figures. The original PDF, SVG and JPG files are provided in [`output/figures/`](output/figures/). The `Fig_*.py` scripts read the numerical inputs in `output/generated/figure_data/`, constructed by `code/validation/prepare_figure_data.py` from the current analysis results. The output plots are written separately to `output/generated/figures/`. The original plotting configurations, numbering, and PDF, SVG and JPG exports are retained. The shared style uses SciencePlots, serif typography, and the manuscript plotting settings.
-
-**Figure reconciliation:** Figures 5 and C.1 are regenerated from the recovered country-level rank and dyadic calculations. Their original archived point distributions do not match those calculations, even though the median ranks and reported dyadic coefficients agree. The original manuscript exports are preserved as historical reference files, not certified replications of these two plots. The new C.1 fitted lines are estimated from the same plotted dyads. The two regenerated plots should be reviewed before replacing the manuscript originals. With the provider microdata omitted, Figure 9 is recomputed from archived country-quintile means and Figure 10 uses archived aggregate coefficients; obtain the microdata to re-estimate both directly.
-
-## Reproducibility and scope
-
-The repository contains the available analysis scripts, original ICP workbooks, archived aggregate inputs, numerical reference tables, and original manuscript figures. The workflow reproduces the available estimates from the supplied analysis inputs and independently verifies selected source-to-summary calculations. Some upstream data preparation steps are preserved as archived analytical inputs rather than reconstructed from every provider's raw files. The figure-data stage constructs plotting inputs from the new estimates and records any differences from archived inputs. Only Figure 10 uses archived coefficients when provider microdata are absent. Figure 9 can still be aggregated from saved country-level means. The checks are not a claim of complete raw-source-to-manuscript replication. See [Validation](docs/VALIDATION.md) for the tested scope and limitations.
-
-Key methodological decisions include maintaining the two 2017 ICP publication vintages separately, restricting country comparisons to matched economies, distinguishing equal-country aggregation from individual survey weighting, and interpreting observational regressions as associations rather than causal effects. The contribution simulations are illustrative scenarios, not estimated individual participation probabilities.
 
 ## Data access and use
 
