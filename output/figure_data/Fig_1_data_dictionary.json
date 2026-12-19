@@ -1,0 +1,27 @@
+{
+  "plot": "Figure 1: Regional allocation of household consumption",
+  "study": "Dynamics of Expenditure and Financial Protection",
+  "data": "World Bank, International Comparison Program, 2017 and 2021 publication releases",
+  "derived_country_source": "data/processed/ICP_146_economy_expenditure_source.csv",
+  "source_files": [
+    "P_Data_Extract_From_ICP_2017.xlsx",
+    "P_Data_Extract_From_ICP_2021.xlsx"
+  ],
+  "measure": "Percent of household final consumption expenditure (8 mutually exclusive categories)",
+  "population": "146 economies with comparable eight-category groups in both historical intervals",
+  "region_aggregation": "Unweighted arithmetic mean of country budget shares within each region, with the same matched countries in every panel",
+  "2017_vintage_note": "ICP 2017 publication contains 2011 and 2017, while ICP 2021 publication has a revised 2017 and 2021. The two 2017 vintages must not be spliced into a single longitudinal series.",
+  "other_residual_note": "The Other consumption group is total household final consumption minus the other seven named categories. It contains other components such as housing, health, education, and recreation and must not be interpreted as savings or insurance contributions.",
+  "region_economy_counts": {
+    "SSA": 45,
+    "SA": 7,
+    "EAP": 17,
+    "ECA": 45,
+    "LAC": 29,
+    "NA": 3
+  },
+  "number_country_vintage_records": 584,
+  "number_country_category_records": 4672,
+  "number_regional_means": 192,
+  "number_regional_changes": 96
+}

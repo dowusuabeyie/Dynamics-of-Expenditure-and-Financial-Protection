@@ -1,0 +1,801 @@
+outcome,country_code,income_quintile,respondents,country_weighted_pct
+Old-age saving,ALB,1,168,2.370950803335025
+Old-age saving,ALB,2,202,0.0
+Old-age saving,ALB,3,233,0.8959454106746907
+Old-age saving,ALB,4,207,4.720071761000034
+Old-age saving,ALB,5,188,10.308932399360993
+Old-age saving,ARM,1,180,1.151259174790928
+Old-age saving,ARM,2,193,1.1129093350324548
+Old-age saving,ARM,3,203,3.322193215343198
+Old-age saving,ARM,4,202,0.1715244242518627
+Old-age saving,ARM,5,216,5.512117162832427
+Old-age saving,AZE,1,171,0.0
+Old-age saving,AZE,2,179,5.280835479583642
+Old-age saving,AZE,3,187,2.843921643534278
+Old-age saving,AZE,4,201,2.0982698494039598
+Old-age saving,AZE,5,243,8.236847257733979
+Old-age saving,BEN,1,163,2.214644355772461
+Old-age saving,BEN,2,168,5.865600936250129
+Old-age saving,BEN,3,169,1.8241321326562616
+Old-age saving,BEN,4,219,1.3293252770122748
+Old-age saving,BEN,5,281,3.704087214510632
+Old-age saving,BFA,1,170,2.84996561053824
+Old-age saving,BFA,2,178,7.029035875128682
+Old-age saving,BFA,3,189,1.7888726394651382
+Old-age saving,BFA,4,181,7.822437330594467
+Old-age saving,BFA,5,280,14.807297355957388
+Old-age saving,BGD,1,202,0.1250682977536807
+Old-age saving,BGD,2,198,1.95090527238382
+Old-age saving,BGD,3,187,1.769866367797038
+Old-age saving,BGD,4,207,3.030860828110889
+Old-age saving,BGD,5,206,6.945044014851797
+Old-age saving,BGR,1,153,8.146978990028153
+Old-age saving,BGR,2,195,11.497232063793335
+Old-age saving,BGR,3,225,15.939681498985042
+Old-age saving,BGR,4,199,22.696102659282683
+Old-age saving,BGR,5,207,34.9904769817685
+Old-age saving,BIH,1,139,4.344347916601445
+Old-age saving,BIH,2,182,11.891627387366372
+Old-age saving,BIH,3,190,14.997420317778746
+Old-age saving,BIH,4,219,14.271645155049317
+Old-age saving,BIH,5,236,15.298767090208598
+Old-age saving,BLZ,1,92,7.580963707795049
+Old-age saving,BLZ,2,92,11.75657589026353
+Old-age saving,BLZ,3,93,7.873478963113686
+Old-age saving,BLZ,4,93,12.562721044106972
+Old-age saving,BLZ,5,134,19.240167932985965
+Old-age saving,BOL,1,168,2.339225712458625
+Old-age saving,BOL,2,162,2.819018499507619
+Old-age saving,BOL,3,178,6.165695567284837
+Old-age saving,BOL,4,220,8.42587465966497
+Old-age saving,BOL,5,262,11.912462377499606
+Old-age saving,BRA,1,193,4.196187641005012
+Old-age saving,BRA,2,169,3.8146250695463526
+Old-age saving,BRA,3,184,8.675033257629778
+Old-age saving,BRA,4,242,8.56346031104188
+Old-age saving,BRA,5,202,25.75086921904794
+Old-age saving,BWA,1,161,0.7033656474500437
+Old-age saving,BWA,2,136,3.3118341630922905
+Old-age saving,BWA,3,170,4.725171129426776
+Old-age saving,BWA,4,197,12.668832142232672
+Old-age saving,BWA,5,331,17.436787637595273
+Old-age saving,CHN,1,732,22.721581480041426
+Old-age saving,CHN,2,829,39.47689031916872
+Old-age saving,CHN,3,840,48.04328642389258
+Old-age saving,CHN,4,766,52.722698754989295
+Old-age saving,CHN,5,847,54.21904156430567
+Old-age saving,CIV,1,167,2.538680823064782
+Old-age saving,CIV,2,165,3.623109129294703
+Old-age saving,CIV,3,195,5.114208413076163
+Old-age saving,CIV,4,202,4.232217110108472
+Old-age saving,CIV,5,268,6.787695069251804
+Old-age saving,CMR,1,165,4.975742965194805
+Old-age saving,CMR,2,164,2.6365066874650296
+Old-age saving,CMR,3,189,4.615667720686858
+Old-age saving,CMR,4,192,6.463283368222621
+Old-age saving,CMR,5,287,6.495869357446458
+Old-age saving,COD,1,114,0.0
+Old-age saving,COD,2,141,6.626084865416117
+Old-age saving,COD,3,197,4.105124497721146
+Old-age saving,COD,4,245,2.2915390192908167
+Old-age saving,COD,5,302,6.712537236120047
+Old-age saving,COG,1,161,0.5878585166802912
+Old-age saving,COG,2,140,7.019751851665469
+Old-age saving,COG,3,189,2.950697491893458
+Old-age saving,COG,4,202,5.156151148137369
+Old-age saving,COG,5,306,6.213362624205649
+Old-age saving,COL,1,200,3.876298017659459
+Old-age saving,COL,2,175,0.1815284136550174
+Old-age saving,COL,3,177,1.1514303619484034
+Old-age saving,COL,4,199,2.584775189831624
+Old-age saving,COL,5,241,5.462319027000284
+Old-age saving,COM,1,188,8.228187247534795
+Old-age saving,COM,2,164,5.906571312959883
+Old-age saving,COM,3,161,9.787626086472088
+Old-age saving,COM,4,218,16.33090576742742
+Old-age saving,COM,5,261,16.58431654027026
+Old-age saving,CRI,1,181,1.5075766010818656
+Old-age saving,CRI,2,180,2.5874979419820114
+Old-age saving,CRI,3,189,8.091149926951765
+Old-age saving,CRI,4,217,14.950906877598385
+Old-age saving,CRI,5,213,34.27409555044286
+Old-age saving,DOM,1,206,1.7900235738812658
+Old-age saving,DOM,2,181,2.009287796993701
+Old-age saving,DOM,3,204,10.506441459465412
+Old-age saving,DOM,4,196,15.31312600445355
+Old-age saving,DOM,5,206,22.578232572800204
+Old-age saving,ECU,1,155,4.168527129587703
+Old-age saving,ECU,2,188,1.7901073968462848
+Old-age saving,ECU,3,193,4.892415072816417
+Old-age saving,ECU,4,209,5.242982171597823
+Old-age saving,ECU,5,253,19.35899321174035
+Old-age saving,ETH,1,175,3.788882091383788
+Old-age saving,ETH,2,168,0.7746852993880466
+Old-age saving,ETH,3,183,2.6218842920335788
+Old-age saving,ETH,4,208,3.628111638735877
+Old-age saving,ETH,5,263,10.479009143411906
+Old-age saving,GAB,1,146,2.562062724624303
+Old-age saving,GAB,2,162,3.5538204434148244
+Old-age saving,GAB,3,185,6.792206583327786
+Old-age saving,GAB,4,196,6.471849936756895
+Old-age saving,GAB,5,310,15.235442966502086
+Old-age saving,GEO,1,160,1.6490082014995868
+Old-age saving,GEO,2,174,1.1218715136988782
+Old-age saving,GEO,3,235,3.3250837435501537
+Old-age saving,GEO,4,192,2.193039302800557
+Old-age saving,GEO,5,230,10.507459210126244
+Old-age saving,GHA,1,162,7.948194699610359
+Old-age saving,GHA,2,168,7.4247372561624445
+Old-age saving,GHA,3,182,23.35018113875751
+Old-age saving,GHA,4,220,18.14684591767997
+Old-age saving,GHA,5,262,33.800882273590446
+Old-age saving,GIN,1,159,6.3197373356049376
+Old-age saving,GIN,2,179,5.808764342258311
+Old-age saving,GIN,3,219,2.40913983022232
+Old-age saving,GIN,4,217,2.7194728804027166
+Old-age saving,GIN,5,225,5.693355360278248
+Old-age saving,GMB,1,172,0.0
+Old-age saving,GMB,2,166,5.295814300832418
+Old-age saving,GMB,3,176,4.874038270667842
+Old-age saving,GMB,4,207,4.52014040051034
+Old-age saving,GMB,5,284,7.942568491384068
+Old-age saving,HND,1,166,3.720020546600399
+Old-age saving,HND,2,170,4.432969701665017
+Old-age saving,HND,3,194,5.031539863487437
+Old-age saving,HND,4,197,4.81973281498292
+Old-age saving,HND,5,269,10.463947583250196
+Old-age saving,HRV,1,185,23.6066383605721
+Old-age saving,HRV,2,180,37.77254868985764
+Old-age saving,HRV,3,207,29.000157922763197
+Old-age saving,HRV,4,185,23.64876843457825
+Old-age saving,HRV,5,233,29.0382974850852
+Old-age saving,IDN,1,210,6.901510809885432
+Old-age saving,IDN,2,199,6.617480458049643
+Old-age saving,IDN,3,209,6.819366495560435
+Old-age saving,IDN,4,205,13.189472386255131
+Old-age saving,IDN,5,244,17.51016470163116
+Old-age saving,IND,1,514,1.9609552026445776
+Old-age saving,IND,2,562,3.3897887021424102
+Old-age saving,IND,3,603,5.383753425265404
+Old-age saving,IND,4,608,7.736997872813039
+Old-age saving,IND,5,710,14.728635757911665
+Old-age saving,KAZ,1,170,22.711558837357128
+Old-age saving,KAZ,2,179,19.51176517963655
+Old-age saving,KAZ,3,176,20.9881018711294
+Old-age saving,KAZ,4,184,23.91590699576391
+Old-age saving,KAZ,5,221,19.18947022655378
+Old-age saving,KEN,1,161,3.96867068163966
+Old-age saving,KEN,2,166,7.159365135185538
+Old-age saving,KEN,3,185,11.1855526845699
+Old-age saving,KEN,4,223,11.820118114880533
+Old-age saving,KEN,5,265,23.04037198351847
+Old-age saving,KGZ,1,181,2.362909796898069
+Old-age saving,KGZ,2,180,3.827493702868909
+Old-age saving,KGZ,3,195,1.2610722446541551
+Old-age saving,KGZ,4,209,1.7302591429492302
+Old-age saving,KGZ,5,216,5.918990295387977
+Old-age saving,KHM,1,234,0.0
+Old-age saving,KHM,2,195,1.6639702583533544
+Old-age saving,KHM,3,194,1.3481041783207108
+Old-age saving,KHM,4,182,6.203065513834298
+Old-age saving,KHM,5,194,2.465553704997849
+Old-age saving,LAO,1,156,1.526919768576674
+Old-age saving,LAO,2,182,3.5562609235283085
+Old-age saving,LAO,3,186,1.114468493515614
+Old-age saving,LAO,4,212,11.804434843351498
+Old-age saving,LAO,5,261,10.539264464532708
+Old-age saving,LBR,1,178,2.3028359579640387
+Old-age saving,LBR,2,177,5.15818117287873
+Old-age saving,LBR,3,205,2.148917405122364
+Old-age saving,LBR,4,206,7.72605918874288
+Old-age saving,LBR,5,235,4.558578146433834
+Old-age saving,LKA,1,208,3.526625295892733
+Old-age saving,LKA,2,181,5.631388647496535
+Old-age saving,LKA,3,182,1.143911202225386
+Old-age saving,LKA,4,188,5.543756678640113
+Old-age saving,LKA,5,238,7.693536565556975
+Old-age saving,MDA,1,160,2.0649613137341603
+Old-age saving,MDA,2,189,1.232225218057421
+Old-age saving,MDA,3,194,0.4324138545916508
+Old-age saving,MDA,4,201,2.1525525149646447
+Old-age saving,MDA,5,249,4.557285774919389
+Old-age saving,MDG,1,168,1.8289081484119185
+Old-age saving,MDG,2,189,0.5185364663564286
+Old-age saving,MDG,3,180,3.237077730471987
+Old-age saving,MDG,4,196,1.6446918953997878
+Old-age saving,MDG,5,266,6.1472949790567455
+Old-age saving,MEX,1,189,5.380659770510201
+Old-age saving,MEX,2,176,2.759341983631276
+Old-age saving,MEX,3,201,1.969525747008781
+Old-age saving,MEX,4,216,6.736913000608159
+Old-age saving,MEX,5,267,13.890360105024332
+Old-age saving,MKD,1,152,2.233889741937454
+Old-age saving,MKD,2,184,13.181401109070052
+Old-age saving,MKD,3,199,9.752097882366636
+Old-age saving,MKD,4,198,17.097118706869985
+Old-age saving,MKD,5,257,24.927488088312167
+Old-age saving,MLI,1,142,3.031364873424441
+Old-age saving,MLI,2,158,6.6026915042445165
+Old-age saving,MLI,3,186,9.481908381973575
+Old-age saving,MLI,4,220,6.859995643176105
+Old-age saving,MLI,5,296,11.61630797424393
+Old-age saving,MNE,1,156,3.0711103913763504
+Old-age saving,MNE,2,149,3.211870586634332
+Old-age saving,MNE,3,191,2.5805628334396533
+Old-age saving,MNE,4,220,8.482070458399296
+Old-age saving,MNE,5,274,16.32229641595296
+Old-age saving,MNG,1,181,1.820009144473106
+Old-age saving,MNG,2,182,3.977698486241128
+Old-age saving,MNG,3,204,6.70751109062023
+Old-age saving,MNG,4,189,4.869650219767024
+Old-age saving,MNG,5,243,11.369693940694786
+Old-age saving,MOZ,1,146,2.1647142507105994
+Old-age saving,MOZ,2,170,1.7870282965024191
+Old-age saving,MOZ,3,168,1.3804050142408824
+Old-age saving,MOZ,4,213,3.237395295000609
+Old-age saving,MOZ,5,310,2.775879500741976
+Old-age saving,MRT,1,162,4.309236929454355
+Old-age saving,MRT,2,178,6.675178476057522
+Old-age saving,MRT,3,189,7.704760069730387
+Old-age saving,MRT,4,200,5.725072742571247
+Old-age saving,MRT,5,268,12.22839084432078
+Old-age saving,MUS,1,118,4.649821110628194
+Old-age saving,MUS,2,159,6.473413253815321
+Old-age saving,MUS,3,205,12.17485894457484
+Old-age saving,MUS,4,226,9.781062500879036
+Old-age saving,MUS,5,284,30.244182148431385
+Old-age saving,MWI,1,166,0.3784524380242742
+Old-age saving,MWI,2,188,4.050314359963768
+Old-age saving,MWI,3,193,0.5163784118411668
+Old-age saving,MWI,4,202,3.272472992441115
+Old-age saving,MWI,5,251,4.79327072824121
+Old-age saving,MYS,1,158,15.607698618783964
+Old-age saving,MYS,2,190,26.455935372386108
+Old-age saving,MYS,3,188,31.49291453377157
+Old-age saving,MYS,4,211,41.94546287102605
+Old-age saving,MYS,5,239,48.24343802658216
+Old-age saving,NAM,1,155,7.047547520151741
+Old-age saving,NAM,2,149,12.455669389817116
+Old-age saving,NAM,3,168,12.39457726330644
+Old-age saving,NAM,4,217,20.979321588901943
+Old-age saving,NAM,5,308,35.064713677291145
+Old-age saving,NER,1,178,2.4013602124607147
+Old-age saving,NER,2,178,1.4140718976486262
+Old-age saving,NER,3,196,1.6433775563430415
+Old-age saving,NER,4,178,0.5540444828765388
+Old-age saving,NER,5,269,1.157924226738904
+Old-age saving,NGA,1,132,0.5456417499532965
+Old-age saving,NGA,2,178,9.92830252347034
+Old-age saving,NGA,3,172,7.220162307282077
+Old-age saving,NGA,4,223,6.993276551297094
+Old-age saving,NGA,5,276,11.234032823200472
+Old-age saving,NIC,1,130,0.8307906021064883
+Old-age saving,NIC,2,185,1.69872701604519
+Old-age saving,NIC,3,227,1.3632247773298165
+Old-age saving,NIC,4,245,1.5247755001093923
+Old-age saving,NIC,5,339,3.313378366023561
+Old-age saving,NPL,1,156,1.4806408714888772
+Old-age saving,NPL,2,175,1.775120675339486
+Old-age saving,NPL,3,187,4.089481962970627
+Old-age saving,NPL,4,216,8.072764258609336
+Old-age saving,NPL,5,265,6.562998992970597
+Old-age saving,PAK,1,138,0.213255999979903
+Old-age saving,PAK,2,159,3.060094950801924
+Old-age saving,PAK,3,196,1.9044580765567225
+Old-age saving,PAK,4,227,5.037517816304428
+Old-age saving,PAK,5,279,4.854286707878603
+Old-age saving,PAN,1,178,2.5562861762040385
+Old-age saving,PAN,2,199,4.292458106704788
+Old-age saving,PAN,3,205,9.019383910315966
+Old-age saving,PAN,4,217,6.450970569564437
+Old-age saving,PAN,5,204,18.67618162761827
+Old-age saving,PER,1,174,1.5301686684925715
+Old-age saving,PER,2,194,4.28011036332336
+Old-age saving,PER,3,186,6.300347086929368
+Old-age saving,PER,4,200,10.388072777409022
+Old-age saving,PER,5,241,20.395491089588923
+Old-age saving,PHL,1,160,2.6248771673497053
+Old-age saving,PHL,2,176,5.128518011394965
+Old-age saving,PHL,3,210,8.125967495753633
+Old-age saving,PHL,4,197,8.723105420880719
+Old-age saving,PHL,5,256,13.04695712967455
+Old-age saving,POL,1,171,12.294092435802249
+Old-age saving,POL,2,170,18.92408690124337
+Old-age saving,POL,3,182,20.959418120546275
+Old-age saving,POL,4,201,25.416804792851345
+Old-age saving,POL,5,229,27.562691014436435
+Old-age saving,PRY,1,171,4.0899699101868965
+Old-age saving,PRY,2,184,2.678950408069478
+Old-age saving,PRY,3,222,2.868638399056604
+Old-age saving,PRY,4,201,5.628438203027562
+Old-age saving,PRY,5,222,12.081376126859716
+Old-age saving,ROU,1,157,3.271919685351722
+Old-age saving,ROU,2,195,1.3483834218202124
+Old-age saving,ROU,3,215,6.799165224230632
+Old-age saving,ROU,4,195,11.950007375926102
+Old-age saving,ROU,5,222,14.741241535460697
+Old-age saving,SEN,1,153,9.194192538098928
+Old-age saving,SEN,2,160,4.875982177011146
+Old-age saving,SEN,3,195,4.250301514713777
+Old-age saving,SEN,4,198,5.896410401223136
+Old-age saving,SEN,5,291,8.105556452209576
+Old-age saving,SLE,1,206,1.7535342103230478
+Old-age saving,SLE,2,164,0.0
+Old-age saving,SLE,3,176,1.5624021936482215
+Old-age saving,SLE,4,206,1.4807907521552044
+Old-age saving,SLE,5,246,5.927601517586456
+Old-age saving,SLV,1,170,0.142663109664057
+Old-age saving,SLV,2,176,0.7275721990170686
+Old-age saving,SLV,3,197,2.1049288921201685
+Old-age saving,SLV,4,199,6.071555530250171
+Old-age saving,SLV,5,258,15.30215371218546
+Old-age saving,SRB,1,149,3.7301355007641934
+Old-age saving,SRB,2,178,10.416762097473232
+Old-age saving,SRB,3,202,14.129940200220473
+Old-age saving,SRB,4,198,21.52388623176969
+Old-age saving,SRB,5,240,22.54313821968397
+Old-age saving,SWZ,1,182,1.8194282211027768
+Old-age saving,SWZ,2,161,5.060324999894934
+Old-age saving,SWZ,3,166,5.205002857144765
+Old-age saving,SWZ,4,221,7.442479647850542
+Old-age saving,SWZ,5,309,9.953331937747036
+Old-age saving,TCD,1,145,7.976756345360306
+Old-age saving,TCD,2,167,0.35896336766756
+Old-age saving,TCD,3,183,3.710459813328231
+Old-age saving,TCD,4,222,5.456353364991244
+Old-age saving,TCD,5,279,5.155015044788952
+Old-age saving,TGO,1,151,3.516924176375174
+Old-age saving,TGO,2,169,4.352979018937167
+Old-age saving,TGO,3,180,6.106693570655141
+Old-age saving,TGO,4,239,8.860041928449434
+Old-age saving,TGO,5,257,16.068327780099246
+Old-age saving,THA,1,220,13.468085448783691
+Old-age saving,THA,2,183,19.047605554665054
+Old-age saving,THA,3,167,26.379070435840774
+Old-age saving,THA,4,175,29.410334993723698
+Old-age saving,THA,5,226,45.12853981063053
+Old-age saving,TJK,1,156,0.0
+Old-age saving,TJK,2,171,1.257326438451647
+Old-age saving,TJK,3,197,1.2137605079039806
+Old-age saving,TJK,4,219,2.209715116879356
+Old-age saving,TJK,5,246,4.499025497480172
+Old-age saving,TUR,1,174,7.085560975326644
+Old-age saving,TUR,2,180,11.012740440203922
+Old-age saving,TUR,3,183,18.831121960222365
+Old-age saving,TUR,4,207,15.060966828397554
+Old-age saving,TUR,5,248,28.530017396868026
+Old-age saving,TZA,1,159,0.0
+Old-age saving,TZA,2,190,3.415306109021349
+Old-age saving,TZA,3,172,2.7553926467774
+Old-age saving,TZA,4,210,5.321769562993425
+Old-age saving,TZA,5,269,8.44524714094596
+Old-age saving,UGA,1,147,7.60188586493788
+Old-age saving,UGA,2,163,9.320073061223686
+Old-age saving,UGA,3,177,7.728690328932728
+Old-age saving,UGA,4,203,10.34730987416695
+Old-age saving,UGA,5,310,10.42597604936501
+Old-age saving,UKR,1,155,3.284974702309866
+Old-age saving,UKR,2,159,2.577466704865324
+Old-age saving,UKR,3,192,4.741465885642955
+Old-age saving,UKR,4,228,4.218035481114743
+Old-age saving,UKR,5,251,14.174591440295142
+Old-age saving,VNM,1,203,4.309954160213895
+Old-age saving,VNM,2,189,16.947593291204505
+Old-age saving,VNM,3,197,18.005185426879823
+Old-age saving,VNM,4,205,28.303784855636277
+Old-age saving,VNM,5,203,33.731524662232886
+Old-age saving,ZAF,1,171,3.1809087844324124
+Old-age saving,ZAF,2,170,3.008443391685325
+Old-age saving,ZAF,3,184,5.041938100634098
+Old-age saving,ZAF,4,209,8.146894007748068
+Old-age saving,ZAF,5,256,16.364043635228313
+Old-age saving,ZMB,1,118,2.1158182048293432
+Old-age saving,ZMB,2,145,4.779429253790945
+Old-age saving,ZMB,3,166,6.361971420288922
+Old-age saving,ZMB,4,233,5.54153231556506
+Old-age saving,ZMB,5,336,9.298275007065833
+Old-age saving,ZWE,1,157,0.649329699455444
+Old-age saving,ZWE,2,172,1.5240710706524483
+Old-age saving,ZWE,3,197,1.9329848205979816
+Old-age saving,ZWE,4,217,0.0
+Old-age saving,ZWE,5,256,6.203521910091158
+Regular insurance payment,ALB,1,168,10.536546043847576
+Regular insurance payment,ALB,2,201,13.50567315226692
+Regular insurance payment,ALB,3,233,12.455344763252889
+Regular insurance payment,ALB,4,207,15.798585348552113
+Regular insurance payment,ALB,5,188,35.91178287914181
+Regular insurance payment,ARM,1,181,28.263023010451704
+Regular insurance payment,ARM,2,192,16.9463255085417
+Regular insurance payment,ARM,3,203,19.702695366167525
+Regular insurance payment,ARM,4,203,23.88725838321441
+Regular insurance payment,ARM,5,217,33.1974025930214
+Regular insurance payment,AZE,1,172,9.866167801401284
+Regular insurance payment,AZE,2,178,11.873860404879167
+Regular insurance payment,AZE,3,188,18.665740887915035
+Regular insurance payment,AZE,4,208,27.107086170490792
+Regular insurance payment,AZE,5,250,27.72082777279092
+Regular insurance payment,BEN,1,163,6.1892073809548585
+Regular insurance payment,BEN,2,168,1.9648224711775752
+Regular insurance payment,BEN,3,169,1.8360226786037184
+Regular insurance payment,BEN,4,219,3.538129258425841
+Regular insurance payment,BEN,5,281,6.566541069701365
+Regular insurance payment,BFA,1,170,2.5535392737434544
+Regular insurance payment,BFA,2,178,3.702557997277696
+Regular insurance payment,BFA,3,190,3.203551019230803
+Regular insurance payment,BFA,4,181,5.052887280198163
+Regular insurance payment,BFA,5,280,7.999678056549573
+Regular insurance payment,BGD,1,202,3.90828706132144
+Regular insurance payment,BGD,2,198,5.82936328281195
+Regular insurance payment,BGD,3,187,4.5930587162458405
+Regular insurance payment,BGD,4,206,3.750620586035606
+Regular insurance payment,BGD,5,206,5.486414480853696
+Regular insurance payment,BGR,1,156,24.50391521808322
+Regular insurance payment,BGR,2,198,29.525623825066283
+Regular insurance payment,BGR,3,228,33.81793871520591
+Regular insurance payment,BGR,4,206,37.70831210919955
+Regular insurance payment,BGR,5,210,55.05539686418776
+Regular insurance payment,BIH,1,141,15.21888364192344
+Regular insurance payment,BIH,2,184,25.676112415553536
+Regular insurance payment,BIH,3,194,26.544851805597915
+Regular insurance payment,BIH,4,222,32.4975970520151
+Regular insurance payment,BIH,5,241,30.29984018065145
+Regular insurance payment,BLZ,1,94,4.196140781098038
+Regular insurance payment,BLZ,2,93,11.905178940686834
+Regular insurance payment,BLZ,3,94,19.121518516431287
+Regular insurance payment,BLZ,4,91,16.357597358816818
+Regular insurance payment,BLZ,5,134,24.65457227938064
+Regular insurance payment,BOL,1,170,2.6645199831700936
+Regular insurance payment,BOL,2,165,2.745881422908688
+Regular insurance payment,BOL,3,178,7.688445233045805
+Regular insurance payment,BOL,4,221,7.374594480413528
+Regular insurance payment,BOL,5,262,14.218893274151515
+Regular insurance payment,BRA,1,195,5.893718772991288
+Regular insurance payment,BRA,2,171,4.595400128486936
+Regular insurance payment,BRA,3,185,12.494417106766596
+Regular insurance payment,BRA,4,242,18.02968878314626
+Regular insurance payment,BRA,5,204,28.37876511864958
+Regular insurance payment,BWA,1,161,16.74519364014722
+Regular insurance payment,BWA,2,137,9.850965480885575
+Regular insurance payment,BWA,3,170,16.937704287639303
+Regular insurance payment,BWA,4,197,21.5617713556576
+Regular insurance payment,BWA,5,333,29.5875956272362
+Regular insurance payment,CHN,1,734,29.306371957025068
+Regular insurance payment,CHN,2,830,49.41603751369455
+Regular insurance payment,CHN,3,841,54.09434361711736
+Regular insurance payment,CHN,4,766,58.83499063734606
+Regular insurance payment,CHN,5,847,59.964613567624006
+Regular insurance payment,CIV,1,168,3.889845689190902
+Regular insurance payment,CIV,2,165,4.051430309437202
+Regular insurance payment,CIV,3,194,4.43364611361601
+Regular insurance payment,CIV,4,203,6.985616355747121
+Regular insurance payment,CIV,5,267,14.716916653285034
+Regular insurance payment,CMR,1,164,2.7764562114631004
+Regular insurance payment,CMR,2,164,1.840142872412929
+Regular insurance payment,CMR,3,189,4.571703505392729
+Regular insurance payment,CMR,4,191,5.112916683627748
+Regular insurance payment,CMR,5,288,5.786352315439807
+Regular insurance payment,COD,1,114,2.008569298540296
+Regular insurance payment,COD,2,141,2.516549602058724
+Regular insurance payment,COD,3,194,3.0802445354763304
+Regular insurance payment,COD,4,243,6.867886003589434
+Regular insurance payment,COD,5,302,7.598305890075259
+Regular insurance payment,COG,1,158,1.3087960383983752
+Regular insurance payment,COG,2,140,5.235248707076331
+Regular insurance payment,COG,3,187,2.3622476742222527
+Regular insurance payment,COG,4,203,2.3085967368734632
+Regular insurance payment,COG,5,307,3.4811935828728906
+Regular insurance payment,COL,1,199,4.6270286726224334
+Regular insurance payment,COL,2,174,2.945281710644212
+Regular insurance payment,COL,3,177,1.2051388112690438
+Regular insurance payment,COL,4,199,3.7717887612483056
+Regular insurance payment,COL,5,242,9.707691239919535
+Regular insurance payment,COM,1,188,5.797986868106754
+Regular insurance payment,COM,2,166,1.3561260370863717
+Regular insurance payment,COM,3,162,6.074935991895988
+Regular insurance payment,COM,4,218,11.129460179706369
+Regular insurance payment,COM,5,263,10.1933286423389
+Regular insurance payment,CRI,1,181,4.808448896717965
+Regular insurance payment,CRI,2,182,5.590228255448109
+Regular insurance payment,CRI,3,194,15.853228445051936
+Regular insurance payment,CRI,4,222,15.33250661696783
+Regular insurance payment,CRI,5,218,26.11871529117748
+Regular insurance payment,DOM,1,204,6.915929826552883
+Regular insurance payment,DOM,2,184,15.661462280809852
+Regular insurance payment,DOM,3,205,17.398476088694085
+Regular insurance payment,DOM,4,195,18.72562897281349
+Regular insurance payment,DOM,5,206,30.685863123130183
+Regular insurance payment,ECU,1,156,0.978859659771746
+Regular insurance payment,ECU,2,188,2.837159353250089
+Regular insurance payment,ECU,3,194,5.484624314406841
+Regular insurance payment,ECU,4,209,3.3116737205879114
+Regular insurance payment,ECU,5,252,12.379179889727755
+Regular insurance payment,ETH,1,176,33.78866610856841
+Regular insurance payment,ETH,2,168,33.9688276166497
+Regular insurance payment,ETH,3,183,38.6745638056471
+Regular insurance payment,ETH,4,208,35.99314635708246
+Regular insurance payment,ETH,5,263,29.54844979593963
+Regular insurance payment,GAB,1,146,3.448818148223196
+Regular insurance payment,GAB,2,162,5.9001472799956485
+Regular insurance payment,GAB,3,186,5.342503576789335
+Regular insurance payment,GAB,4,196,11.040277947808235
+Regular insurance payment,GAB,5,309,16.175609865615634
+Regular insurance payment,GEO,1,160,2.462964995267368
+Regular insurance payment,GEO,2,175,7.380294549073207
+Regular insurance payment,GEO,3,235,6.601627098693386
+Regular insurance payment,GEO,4,193,15.147220101529529
+Regular insurance payment,GEO,5,231,18.70932644313829
+Regular insurance payment,GHA,1,164,5.048534815161154
+Regular insurance payment,GHA,2,169,4.709763055055484
+Regular insurance payment,GHA,3,183,17.269575333384427
+Regular insurance payment,GHA,4,220,14.584279602096869
+Regular insurance payment,GHA,5,263,25.30734182346003
+Regular insurance payment,GIN,1,159,7.349373158714509
+Regular insurance payment,GIN,2,180,9.997840279654572
+Regular insurance payment,GIN,3,219,8.2892642111694
+Regular insurance payment,GIN,4,217,5.405378507876915
+Regular insurance payment,GIN,5,225,7.224743020379735
+Regular insurance payment,GMB,1,171,2.0460234059638127
+Regular insurance payment,GMB,2,165,6.116553374472206
+Regular insurance payment,GMB,3,176,1.1547998624393978
+Regular insurance payment,GMB,4,206,2.1610610673959827
+Regular insurance payment,GMB,5,280,2.924715875894775
+Regular insurance payment,HND,1,167,3.0576957718252724
+Regular insurance payment,HND,2,171,4.417928164347794
+Regular insurance payment,HND,3,195,4.723135112850226
+Regular insurance payment,HND,4,198,4.677926792990339
+Regular insurance payment,HND,5,270,8.073649400441704
+Regular insurance payment,HRV,1,183,40.13424619054922
+Regular insurance payment,HRV,2,179,45.35250061655709
+Regular insurance payment,HRV,3,208,52.60001811048303
+Regular insurance payment,HRV,4,184,46.671732202803625
+Regular insurance payment,HRV,5,234,53.4816501925402
+Regular insurance payment,IDN,1,210,4.8471575876496376
+Regular insurance payment,IDN,2,198,6.909091701359933
+Regular insurance payment,IDN,3,209,3.5890997837059726
+Regular insurance payment,IDN,4,205,7.913616465087675
+Regular insurance payment,IDN,5,242,10.57598665363616
+Regular insurance payment,IND,1,514,2.813233196761887
+Regular insurance payment,IND,2,562,6.425345456130264
+Regular insurance payment,IND,3,603,8.87163673224373
+Regular insurance payment,IND,4,608,12.0940802133039
+Regular insurance payment,IND,5,712,19.56877179948648
+Regular insurance payment,KAZ,1,177,28.04404376690012
+Regular insurance payment,KAZ,2,183,22.145334772732944
+Regular insurance payment,KAZ,3,186,25.582853406694213
+Regular insurance payment,KAZ,4,196,32.40746082787202
+Regular insurance payment,KAZ,5,237,25.263037325823053
+Regular insurance payment,KEN,1,161,6.540222549321804
+Regular insurance payment,KEN,2,166,10.368006403934295
+Regular insurance payment,KEN,3,185,10.054074252025508
+Regular insurance payment,KEN,4,223,12.015235586355514
+Regular insurance payment,KEN,5,265,27.57769949254804
+Regular insurance payment,KGZ,1,182,16.993984798800987
+Regular insurance payment,KGZ,2,178,15.861823456544371
+Regular insurance payment,KGZ,3,199,10.965702101402435
+Regular insurance payment,KGZ,4,208,4.551978187369535
+Regular insurance payment,KGZ,5,216,7.928576331048194
+Regular insurance payment,KHM,1,233,4.977805470697556
+Regular insurance payment,KHM,2,195,4.901444937598978
+Regular insurance payment,KHM,3,192,5.785846948076095
+Regular insurance payment,KHM,4,182,11.31165826740034
+Regular insurance payment,KHM,5,193,10.665848233765598
+Regular insurance payment,LAO,1,157,6.5662450307324525
+Regular insurance payment,LAO,2,182,9.116730289501506
+Regular insurance payment,LAO,3,186,18.7244538297864
+Regular insurance payment,LAO,4,212,19.956368574406223
+Regular insurance payment,LAO,5,260,19.65925129273871
+Regular insurance payment,LBR,1,178,2.811990316236682
+Regular insurance payment,LBR,2,177,5.655322410441103
+Regular insurance payment,LBR,3,205,0.2024771743707181
+Regular insurance payment,LBR,4,206,3.733420203711888
+Regular insurance payment,LBR,5,235,4.107393721963528
+Regular insurance payment,LKA,1,208,6.331886700667293
+Regular insurance payment,LKA,2,181,10.886534788558938
+Regular insurance payment,LKA,3,183,8.744320712838592
+Regular insurance payment,LKA,4,188,8.613488126611205
+Regular insurance payment,LKA,5,240,15.242232234768572
+Regular insurance payment,MDA,1,162,15.932305653164052
+Regular insurance payment,MDA,2,189,11.148432494472988
+Regular insurance payment,MDA,3,193,11.093275215609044
+Regular insurance payment,MDA,4,201,17.169760341244125
+Regular insurance payment,MDA,5,251,24.89319280297365
+Regular insurance payment,MDG,1,168,3.005328142344277
+Regular insurance payment,MDG,2,189,2.1963742665215467
+Regular insurance payment,MDG,3,180,3.703735305353109
+Regular insurance payment,MDG,4,197,3.0540530371894383
+Regular insurance payment,MDG,5,266,3.068181624414321
+Regular insurance payment,MEX,1,190,4.592406396066884
+Regular insurance payment,MEX,2,176,3.4071881798793244
+Regular insurance payment,MEX,3,201,7.274453380250313
+Regular insurance payment,MEX,4,215,7.677953484032692
+Regular insurance payment,MEX,5,267,16.434298624691053
+Regular insurance payment,MKD,1,154,8.586814509913323
+Regular insurance payment,MKD,2,186,27.26001460664429
+Regular insurance payment,MKD,3,200,27.88908215149015
+Regular insurance payment,MKD,4,199,32.92551659248966
+Regular insurance payment,MKD,5,258,43.31595390272425
+Regular insurance payment,MLI,1,142,3.6537332558648266
+Regular insurance payment,MLI,2,158,1.9526844728423127
+Regular insurance payment,MLI,3,184,5.879640192743963
+Regular insurance payment,MLI,4,220,7.715392275463695
+Regular insurance payment,MLI,5,296,12.876457056276228
+Regular insurance payment,MNE,1,158,17.174836128732636
+Regular insurance payment,MNE,2,148,22.20393762325072
+Regular insurance payment,MNE,3,189,29.50889940742408
+Regular insurance payment,MNE,4,219,34.20618114297288
+Regular insurance payment,MNE,5,277,45.39524024901082
+Regular insurance payment,MNG,1,181,37.4113463619814
+Regular insurance payment,MNG,2,182,38.23888998251312
+Regular insurance payment,MNG,3,204,49.65669230084245
+Regular insurance payment,MNG,4,188,46.0356999532809
+Regular insurance payment,MNG,5,244,57.57970168987708
+Regular insurance payment,MOZ,1,147,1.7723426106466575
+Regular insurance payment,MOZ,2,170,2.396204322415068
+Regular insurance payment,MOZ,3,168,4.649962549842841
+Regular insurance payment,MOZ,4,213,3.446356625211285
+Regular insurance payment,MOZ,5,310,10.466507982659296
+Regular insurance payment,MRT,1,163,10.313827821254623
+Regular insurance payment,MRT,2,178,14.641225630592162
+Regular insurance payment,MRT,3,190,8.39326837830098
+Regular insurance payment,MRT,4,200,14.332566164604431
+Regular insurance payment,MRT,5,269,19.80756548444654
+Regular insurance payment,MUS,1,119,15.140201190366795
+Regular insurance payment,MUS,2,159,16.695617870258005
+Regular insurance payment,MUS,3,206,25.29478831571684
+Regular insurance payment,MUS,4,227,21.95406121912091
+Regular insurance payment,MUS,5,288,43.319102944336535
+Regular insurance payment,MWI,1,166,3.4640384220065696
+Regular insurance payment,MWI,2,188,2.627972348738448
+Regular insurance payment,MWI,3,192,2.978345961351772
+Regular insurance payment,MWI,4,202,4.617671730325262
+Regular insurance payment,MWI,5,250,5.162145406451657
+Regular insurance payment,MYS,1,161,11.351237498614836
+Regular insurance payment,MYS,2,189,12.625164544445193
+Regular insurance payment,MYS,3,191,24.387880876368445
+Regular insurance payment,MYS,4,211,31.218329930678003
+Regular insurance payment,MYS,5,242,44.56230925915866
+Regular insurance payment,NAM,1,155,8.854711042388635
+Regular insurance payment,NAM,2,150,11.131481756703236
+Regular insurance payment,NAM,3,168,11.693993870644578
+Regular insurance payment,NAM,4,217,24.42506160546052
+Regular insurance payment,NAM,5,307,39.2255908151617
+Regular insurance payment,NER,1,179,4.261188279707541
+Regular insurance payment,NER,2,177,4.11927602274375
+Regular insurance payment,NER,3,196,3.602373969414342
+Regular insurance payment,NER,4,178,1.9858949958339007
+Regular insurance payment,NER,5,269,2.814095331301246
+Regular insurance payment,NGA,1,133,0.5185785814864733
+Regular insurance payment,NGA,2,179,2.44072212165848
+Regular insurance payment,NGA,3,172,5.132304633737183
+Regular insurance payment,NGA,4,226,5.220797404307285
+Regular insurance payment,NGA,5,284,8.280577567986382
+Regular insurance payment,NIC,1,130,2.9468604250012653
+Regular insurance payment,NIC,2,185,2.906437468419428
+Regular insurance payment,NIC,3,226,10.701882352343702
+Regular insurance payment,NIC,4,245,11.095788605087584
+Regular insurance payment,NIC,5,339,7.563978007523898
+Regular insurance payment,NPL,1,156,7.946024963439395
+Regular insurance payment,NPL,2,175,14.299173174886148
+Regular insurance payment,NPL,3,186,13.102127725851906
+Regular insurance payment,NPL,4,216,13.757662803272211
+Regular insurance payment,NPL,5,265,15.890677999151483
+Regular insurance payment,PAK,1,139,1.9976658466862465
+Regular insurance payment,PAK,2,159,0.573059134690279
+Regular insurance payment,PAK,3,195,1.8012532688942584
+Regular insurance payment,PAK,4,226,3.610253640081878
+Regular insurance payment,PAK,5,279,3.170744287955719
+Regular insurance payment,PAN,1,177,3.789786539431144
+Regular insurance payment,PAN,2,200,8.508632665332797
+Regular insurance payment,PAN,3,206,8.051991080405587
+Regular insurance payment,PAN,4,216,15.812396567323802
+Regular insurance payment,PAN,5,205,15.994647093164891
+Regular insurance payment,PER,1,175,0.7207264599767588
+Regular insurance payment,PER,2,194,6.965085550068897
+Regular insurance payment,PER,3,186,7.468382639910422
+Regular insurance payment,PER,4,200,13.964870453042854
+Regular insurance payment,PER,5,242,22.153476886982737
+Regular insurance payment,PHL,1,160,5.5026072748431085
+Regular insurance payment,PHL,2,176,8.389399330095342
+Regular insurance payment,PHL,3,210,13.684777231184931
+Regular insurance payment,PHL,4,197,9.148541478787392
+Regular insurance payment,PHL,5,256,18.75496611858669
+Regular insurance payment,POL,1,180,50.33710234304658
+Regular insurance payment,POL,2,176,45.20124047046132
+Regular insurance payment,POL,3,190,51.19803347921318
+Regular insurance payment,POL,4,208,49.50725665610732
+Regular insurance payment,POL,5,243,54.35259422131325
+Regular insurance payment,PRY,1,171,5.65981816001638
+Regular insurance payment,PRY,2,184,4.48173734244779
+Regular insurance payment,PRY,3,222,2.9645219931425344
+Regular insurance payment,PRY,4,201,7.678368236740746
+Regular insurance payment,PRY,5,222,18.99402684484908
+Regular insurance payment,ROU,1,159,10.533059379414308
+Regular insurance payment,ROU,2,195,22.993276675798494
+Regular insurance payment,ROU,3,217,26.66229099844491
+Regular insurance payment,ROU,4,197,34.03620015653873
+Regular insurance payment,ROU,5,225,38.385476729584425
+Regular insurance payment,SEN,1,154,7.267587865875045
+Regular insurance payment,SEN,2,161,6.353539039795919
+Regular insurance payment,SEN,3,195,8.315029140783762
+Regular insurance payment,SEN,4,198,11.431053973814096
+Regular insurance payment,SEN,5,291,12.745528505576855
+Regular insurance payment,SLE,1,206,5.939619177321444
+Regular insurance payment,SLE,2,164,3.528021930006392
+Regular insurance payment,SLE,3,175,7.380695373544965
+Regular insurance payment,SLE,4,205,6.23003328450783
+Regular insurance payment,SLE,5,244,7.231133828587226
+Regular insurance payment,SLV,1,170,2.3600688622326613
+Regular insurance payment,SLV,2,176,1.1928974022256489
+Regular insurance payment,SLV,3,197,4.983726702762462
+Regular insurance payment,SLV,4,199,3.443427244875857
+Regular insurance payment,SLV,5,258,12.017216938891028
+Regular insurance payment,SRB,1,147,17.660778286024538
+Regular insurance payment,SRB,2,184,15.851922610923582
+Regular insurance payment,SRB,3,200,22.551728765259945
+Regular insurance payment,SRB,4,200,33.10434994658758
+Regular insurance payment,SRB,5,244,32.369708057407415
+Regular insurance payment,SWZ,1,182,9.184184185713768
+Regular insurance payment,SWZ,2,160,15.371147165899377
+Regular insurance payment,SWZ,3,165,16.58813001112667
+Regular insurance payment,SWZ,4,221,20.10675639640541
+Regular insurance payment,SWZ,5,309,25.12016882788416
+Regular insurance payment,TCD,1,144,10.987987298083942
+Regular insurance payment,TCD,2,166,2.678318190274179
+Regular insurance payment,TCD,3,181,2.2496357529658755
+Regular insurance payment,TCD,4,223,2.931349380846529
+Regular insurance payment,TCD,5,278,8.823145341542087
+Regular insurance payment,TGO,1,152,5.4573085989842784
+Regular insurance payment,TGO,2,170,2.244187158573485
+Regular insurance payment,TGO,3,180,4.902468046861908
+Regular insurance payment,TGO,4,239,7.739619647921832
+Regular insurance payment,TGO,5,258,23.05371013769449
+Regular insurance payment,THA,1,224,7.475096051723147
+Regular insurance payment,THA,2,183,24.693618199826066
+Regular insurance payment,THA,3,170,17.873164105580578
+Regular insurance payment,THA,4,183,25.10639919597701
+Regular insurance payment,THA,5,236,30.38195745598879
+Regular insurance payment,TJK,1,152,18.998322749675676
+Regular insurance payment,TJK,2,170,15.711635863877238
+Regular insurance payment,TJK,3,197,16.84772597508635
+Regular insurance payment,TJK,4,213,10.703510248135135
+Regular insurance payment,TJK,5,246,6.408011456334095
+Regular insurance payment,TUR,1,174,6.427755963825656
+Regular insurance payment,TUR,2,180,7.871178343421182
+Regular insurance payment,TUR,3,183,9.47663344168349
+Regular insurance payment,TUR,4,208,14.018123232077272
+Regular insurance payment,TUR,5,249,33.664466005588075
+Regular insurance payment,TZA,1,159,8.325219130799237
+Regular insurance payment,TZA,2,190,16.502938249894935
+Regular insurance payment,TZA,3,172,19.04008935548685
+Regular insurance payment,TZA,4,210,20.49107211705569
+Regular insurance payment,TZA,5,269,28.51484831141682
+Regular insurance payment,UGA,1,147,4.195795974466578
+Regular insurance payment,UGA,2,163,11.077032179134305
+Regular insurance payment,UGA,3,177,3.6588350463747794
+Regular insurance payment,UGA,4,203,8.10191045117653
+Regular insurance payment,UGA,5,310,4.997191895311719
+Regular insurance payment,UKR,1,157,17.951959190767194
+Regular insurance payment,UKR,2,161,15.018089588511982
+Regular insurance payment,UKR,3,192,23.53186345293128
+Regular insurance payment,UKR,4,230,25.540445926349324
+Regular insurance payment,UKR,5,254,29.65381597412805
+Regular insurance payment,VNM,1,202,18.513379085129756
+Regular insurance payment,VNM,2,189,18.834373783688257
+Regular insurance payment,VNM,3,198,15.993058044299453
+Regular insurance payment,VNM,4,207,16.539978748005424
+Regular insurance payment,VNM,5,203,15.491735794595588
+Regular insurance payment,ZAF,1,171,16.327471540933047
+Regular insurance payment,ZAF,2,170,18.09764769503147
+Regular insurance payment,ZAF,3,185,22.7638073677722
+Regular insurance payment,ZAF,4,210,26.072922265451
+Regular insurance payment,ZAF,5,261,35.52178861532514
+Regular insurance payment,ZMB,1,117,3.319462330182817
+Regular insurance payment,ZMB,2,145,2.8946221537434345
+Regular insurance payment,ZMB,3,165,8.56785888880222
+Regular insurance payment,ZMB,4,234,9.147733895940055
+Regular insurance payment,ZMB,5,336,19.38370512014639
+Regular insurance payment,ZWE,1,156,2.090744698922114
+Regular insurance payment,ZWE,2,172,3.6090541420193016
+Regular insurance payment,ZWE,3,198,1.248202816173154
+Regular insurance payment,ZWE,4,217,5.092840290739143
+Regular insurance payment,ZWE,5,256,22.54737231016608

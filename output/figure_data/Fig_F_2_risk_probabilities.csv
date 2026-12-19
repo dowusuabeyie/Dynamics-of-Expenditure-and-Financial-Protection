@@ -1,0 +1,13 @@
+panel,assumed_earnings_cv_pct,payment_type,probability_pct
+Self-employment,15.0,Flat contribution,77.01653236922394
+Self-employment,15.0,Income-proportional,77.23172592731106
+Self-employment,35.0,Flat contribution,66.185703509504
+Self-employment,35.0,Income-proportional,66.69460847531113
+Self-employment,60.0,Flat contribution,55.80682621980735
+Self-employment,60.0,Income-proportional,56.35863260660763
+Wage and salary,15.0,Flat contribution,58.295045840515634
+Wage and salary,15.0,Income-proportional,58.607478623636844
+Wage and salary,35.0,Flat contribution,48.58197816516023
+Wage and salary,35.0,Income-proportional,48.79474031899155
+Wage and salary,60.0,Flat contribution,42.28893729467595
+Wage and salary,60.0,Income-proportional,42.42416390911455

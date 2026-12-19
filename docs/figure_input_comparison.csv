@@ -1,0 +1,17 @@
+file,status,source,rows,maximum_absolute_difference,detail
+Fig_1_regional_mean_shares.csv,matched,ICP panel,192,0.0,
+Fig_2_regional_mean_annual_diversity_changes.csv,matched,ICP annual diversity changes,24,1.1427490897997217e-16,
+Fig_3_shannon_decomposition_annual_changes.csv,matched,ICP Shannon decomposition (four decimal manuscript precision),36,9.974659986866641e-17,
+Fig_4_expenditure_elasticities.csv,matched,GCD fixed-effect expenditure elasticities,11,0.0,
+Fig_5_country_rank_dispersion.csv,differs,GCD complete-country elasticity rankings,682,4.0,rank: max difference 4
+Fig_5_median_ranks.csv,matched,GCD median country ranks,11,0.0,
+Fig_6_dispersion_changes.csv,matched,Aitchison dispersion and paired bootstrap,12,0.0,
+Fig_7_balanced_country_summary.csv,matched,Balanced 71-economy Findex panel,5,0.0,
+Fig_8_pathway_transition_matrix.csv,matched,Matched 94-economy pathway matrix,4,0.0,
+Fig_9_summary.csv,matched,Microdata estimates,10,3.552713678800501e-15,
+Fig_10_resilience_associations.csv,matched,Weighted Findex resilience regressions,6,3.777422818984633e-12,
+Fig_11_contribution_scenarios.csv,matched,OECD contribution feasibility scenarios,18,0.0,
+Fig_C_1_pairwise_hierarchy_data.csv,differs,GCD pairwise rank distances,1891,,Reference point distribution differs from estimated country-pair distances
+Fig_D_1_country_rank_reversals.csv,matched,Seven-category ICP rank reversals,292,0.0,
+Fig_F_1_country_source_series.csv,matched,OECD household income and consumption accounts,156,7.105427357601002e-15,
+Fig_F_2_risk_probabilities.csv,matched,OECD lognormal income risk scenarios,12,7.105427357601002e-15,

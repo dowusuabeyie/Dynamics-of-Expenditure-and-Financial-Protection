@@ -1,0 +1,12 @@
+category,estimate,se,ci_low,ci_high,countries
+Food and beverages,0.669,0.02,0.629,0.709,81
+Energy,0.829,0.036,0.758,0.901,79
+Clothing and footwear,0.955,0.037,0.883,1.027,81
+Health,1.057,0.036,0.987,1.127,79
+Water,1.108,0.044,1.023,1.194,76
+Other goods and services,1.13,0.021,1.09,1.171,81
+Education,1.251,0.06,1.134,1.368,78
+Housing,1.253,0.046,1.164,1.343,81
+Communication (ICT),1.382,0.043,1.298,1.467,80
+Transport,1.568,0.04,1.491,1.646,81
+Financial services,1.807,0.101,1.609,2.005,69

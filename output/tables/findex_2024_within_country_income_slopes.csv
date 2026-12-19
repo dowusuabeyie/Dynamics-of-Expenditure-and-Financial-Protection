@@ -1,0 +1,156 @@
+country_code,outcome,observations,income_quintile_slope_pp
+ALB,Insurance payment,997,5.293832528940672
+ARM,Insurance payment,996,1.6932196186704722
+AZE,Insurance payment,996,5.094755083912704
+BEN,Insurance payment,1000,0.23251464445338288
+BFA,Insurance payment,999,1.2262556904538615
+BGD,Insurance payment,999,0.11231512466605843
+BGR,Insurance payment,998,6.934549482117282
+BIH,Insurance payment,982,3.6895191471153077
+BLZ,Insurance payment,506,4.537539223830378
+BOL,Insurance payment,996,2.7698350673785765
+BRA,Insurance payment,997,5.846923056059561
+BWA,Insurance payment,998,3.7417154985267613
+CHN,Insurance payment,4018,7.071277423797373
+CIV,Insurance payment,997,2.461276518705604
+CMR,Insurance payment,996,0.9280041774709199
+COD,Insurance payment,994,1.5546265499624454
+COG,Insurance payment,995,0.13537749661120393
+COL,Insurance payment,991,1.1114733077768324
+COM,Insurance payment,997,1.8719908324986558
+CRI,Insurance payment,997,5.2336479047817335
+DOM,Insurance payment,994,5.051398024675892
+ECU,Insurance payment,999,2.330973026202103
+ETH,Insurance payment,998,-0.6435817690213467
+GAB,Insurance payment,999,3.0614512167670918
+GEO,Insurance payment,994,4.0256938657700125
+GHA,Insurance payment,999,5.045999655225851
+GIN,Insurance payment,1000,-0.48641275005300133
+GMB,Insurance payment,998,-0.2226766978519707
+HND,Insurance payment,1001,1.0294851057109085
+HRV,Insurance payment,988,2.7938742263288994
+IDN,Insurance payment,1064,1.2447336919305692
+IND,Insurance payment,2999,3.918488487345205
+KAZ,Insurance payment,979,0.48056483670554667
+KEN,Insurance payment,1000,4.369577397236979
+KGZ,Insurance payment,983,-2.9408288363524786
+KHM,Insurance payment,995,1.7799398163464515
+LAO,Insurance payment,997,3.7076473353008508
+LBR,Insurance payment,1001,0.06642386339059969
+LKA,Insurance payment,1000,1.5520521805338519
+MDA,Insurance payment,996,2.3949406308838888
+MDG,Insurance payment,1000,0.09867227196031841
+MEX,Insurance payment,1049,2.796192759163653
+MKD,Insurance payment,997,7.51278359759521
+MLI,Insurance payment,1000,2.419392181303763
+MNE,Insurance payment,991,6.842039928964979
+MNG,Insurance payment,999,4.822638421710472
+MOZ,Insurance payment,1008,1.8474687866586268
+MRT,Insurance payment,1000,1.868492226780978
+MUS,Insurance payment,999,6.148202768958016
+MWI,Insurance payment,998,0.5384064578982819
+MYS,Insurance payment,994,8.496854945133238
+NAM,Insurance payment,997,7.399949501772568
+NER,Insurance payment,999,-0.5028574112368888
+NGA,Insurance payment,994,1.8302035219374533
+NIC,Insurance payment,1125,1.7433005290764532
+NPL,Insurance payment,998,1.5343369232687294
+PAK,Insurance payment,998,0.5371512690737238
+PAN,Insurance payment,1004,3.171789998908158
+PER,Insurance payment,997,4.990250006065688
+PHL,Insurance payment,999,2.7130093894363583
+POL,Insurance payment,997,1.2413840289075335
+PRY,Insurance payment,1000,2.996019001780006
+ROU,Insurance payment,993,6.6713415561007805
+SEN,Insurance payment,999,1.60263289989871
+SLE,Insurance payment,994,0.5308568244072925
+SLV,Insurance payment,1000,2.156861560480995
+SRB,Insurance payment,975,4.681020125277343
+SWZ,Insurance payment,1037,3.672399345791914
+TCD,Insurance payment,992,-0.41492696937294443
+TGO,Insurance payment,999,4.072199483973316
+THA,Insurance payment,996,4.626052625999854
+TJK,Insurance payment,978,-3.022322736493465
+TUR,Insurance payment,994,6.057630430642486
+TZA,Insurance payment,1000,4.436798278407398
+UGA,Insurance payment,1000,-0.1367799920859601
+UKR,Insurance payment,994,3.386899125010644
+VNM,Insurance payment,999,-0.8337303334688752
+ZAF,Insurance payment,997,4.782981256792622
+ZMB,Insurance payment,997,3.8480128152348727
+ZWE,Insurance payment,999,4.243181463819236
+ALB,Old-age saving (conditional interview sample),120,-0.1911216100178413
+AZE,Old-age saving (conditional interview sample),179,-3.5772830400071016
+BEN,Old-age saving (conditional interview sample),297,-3.817055974323485
+BFA,Old-age saving (conditional interview sample),360,2.6762671381658105
+BGR,Old-age saving (conditional interview sample),439,7.092944207126996
+BIH,Old-age saving (conditional interview sample),258,4.136474435482024
+BLZ,Old-age saving (conditional interview sample),166,1.2707562828279246
+BOL,Old-age saving (conditional interview sample),269,3.219914767288408
+BRA,Old-age saving (conditional interview sample),318,6.365425592445331
+BWA,Old-age saving (conditional interview sample),481,6.556658262646488
+CHN,Old-age saving (conditional interview sample),3204,4.486729335458039
+CIV,Old-age saving (conditional interview sample),427,-0.20177964949168298
+CMR,Old-age saving (conditional interview sample),358,-1.383513655756366
+COD,Old-age saving (conditional interview sample),358,-1.422152714773293
+COG,Old-age saving (conditional interview sample),332,0.18176164732284256
+COL,Old-age saving (conditional interview sample),238,-0.6685357556472538
+COM,Old-age saving (conditional interview sample),228,1.120625778438321
+CRI,Old-age saving (conditional interview sample),337,12.490736987441792
+DOM,Old-age saving (conditional interview sample),256,7.160562961403929
+ECU,Old-age saving (conditional interview sample),228,5.152842957628243
+ETH,Old-age saving (conditional interview sample),364,3.3046661707251292
+GAB,Old-age saving (conditional interview sample),453,4.779017541412732
+GEO,Old-age saving (conditional interview sample),198,5.039402374716993
+GHA,Old-age saving (conditional interview sample),702,6.157348766330801
+GIN,Old-age saving (conditional interview sample),314,-4.500160092636651
+GMB,Old-age saving (conditional interview sample),305,4.140113355516144
+HND,Old-age saving (conditional interview sample),185,2.0291351173123044
+HRV,Old-age saving (conditional interview sample),472,-2.240307103120098
+IDN,Old-age saving (conditional interview sample),272,-2.7209128595563024
+IND,Old-age saving (conditional interview sample),870,3.852720021936129
+KAZ,Old-age saving (conditional interview sample),385,-2.7576165805779285
+KEN,Old-age saving (conditional interview sample),578,4.102572259813545
+KGZ,Old-age saving (conditional interview sample),204,-0.6260460183116836
+LAO,Old-age saving (conditional interview sample),168,6.9047528797754385
+LBR,Old-age saving (conditional interview sample),309,0.21855759567180957
+LKA,Old-age saving (conditional interview sample),234,-2.510581225887715
+MDG,Old-age saving (conditional interview sample),121,-1.7615175800520286
+MEX,Old-age saving (conditional interview sample),161,-2.0108860973767397
+MKD,Old-age saving (conditional interview sample),358,2.489684163808661
+MLI,Old-age saving (conditional interview sample),366,0.7519046210425443
+MNE,Old-age saving (conditional interview sample),266,5.435012220715476
+MNG,Old-age saving (conditional interview sample),369,2.2718565776974695
+MOZ,Old-age saving (conditional interview sample),254,-1.4871332426880408
+MRT,Old-age saving (conditional interview sample),205,4.414025470531628
+MUS,Old-age saving (conditional interview sample),390,7.230818492668306
+MWI,Old-age saving (conditional interview sample),334,0.14251827670414338
+MYS,Old-age saving (conditional interview sample),498,2.5335465712754783
+NAM,Old-age saving (conditional interview sample),493,6.632260257801148
+NGA,Old-age saving (conditional interview sample),569,1.3764225142335855
+NIC,Old-age saving (conditional interview sample),145,0.19686466589622925
+NPL,Old-age saving (conditional interview sample),252,0.9269975956623816
+PAK,Old-age saving (conditional interview sample),163,1.1197815692756063
+PAN,Old-age saving (conditional interview sample),308,3.3392363637947127
+PER,Old-age saving (conditional interview sample),312,6.710571543084591
+PHL,Old-age saving (conditional interview sample),207,-1.8728803167179793
+POL,Old-age saving (conditional interview sample),435,5.36185206093243
+PRY,Old-age saving (conditional interview sample),163,-1.6363763960252191
+ROU,Old-age saving (conditional interview sample),246,4.539843663498236
+SEN,Old-age saving (conditional interview sample),620,-1.1320878291241965
+SLE,Old-age saving (conditional interview sample),259,2.1653180097978693
+SLV,Old-age saving (conditional interview sample),126,9.561789545106745
+SRB,Old-age saving (conditional interview sample),248,5.051041770246316
+SWZ,Old-age saving (conditional interview sample),404,2.5494517706225883
+TCD,Old-age saving (conditional interview sample),167,-1.415742727633825
+TGO,Old-age saving (conditional interview sample),378,2.840134339760305
+THA,Old-age saving (conditional interview sample),457,4.613673152412552
+TJK,Old-age saving (conditional interview sample),126,6.128369567953988
+TUR,Old-age saving (conditional interview sample),294,2.8325801364807566
+TZA,Old-age saving (conditional interview sample),304,4.078053846556355
+UGA,Old-age saving (conditional interview sample),598,-1.7564981469159913
+UKR,Old-age saving (conditional interview sample),267,1.0801217261262732
+VNM,Old-age saving (conditional interview sample),411,4.400928421287285
+ZAF,Old-age saving (conditional interview sample),332,4.235519546968753
+ZMB,Old-age saving (conditional interview sample),601,1.6611386243259012
+ZWE,Old-age saving (conditional interview sample),151,2.188965176984855

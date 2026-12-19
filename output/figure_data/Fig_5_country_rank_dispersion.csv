@@ -1,0 +1,683 @@
+category,rank,point_id
+Food and beverages,1,1
+Food and beverages,1,2
+Food and beverages,1,3
+Food and beverages,1,4
+Food and beverages,1,5
+Food and beverages,1,6
+Food and beverages,1,7
+Food and beverages,1,8
+Food and beverages,1,9
+Food and beverages,1,10
+Food and beverages,1,11
+Food and beverages,1,12
+Food and beverages,1,13
+Food and beverages,1,14
+Food and beverages,1,15
+Food and beverages,1,16
+Food and beverages,1,17
+Food and beverages,1,18
+Food and beverages,1,19
+Food and beverages,2,20
+Food and beverages,2,21
+Food and beverages,2,22
+Food and beverages,2,23
+Food and beverages,2,24
+Food and beverages,2,25
+Food and beverages,2,26
+Food and beverages,2,27
+Food and beverages,2,28
+Food and beverages,2,29
+Food and beverages,2,30
+Food and beverages,2,31
+Food and beverages,2,32
+Food and beverages,2,33
+Food and beverages,2,34
+Food and beverages,2,35
+Food and beverages,2,36
+Food and beverages,2,37
+Food and beverages,2,38
+Food and beverages,2,39
+Food and beverages,2,40
+Food and beverages,2,41
+Food and beverages,3,42
+Food and beverages,3,43
+Food and beverages,3,44
+Food and beverages,3,45
+Food and beverages,3,46
+Food and beverages,3,47
+Food and beverages,3,48
+Food and beverages,3,49
+Food and beverages,3,50
+Food and beverages,4,51
+Food and beverages,4,52
+Food and beverages,4,53
+Food and beverages,4,54
+Food and beverages,4,55
+Food and beverages,4,56
+Food and beverages,4,57
+Food and beverages,4,58
+Food and beverages,4,59
+Food and beverages,5,60
+Food and beverages,5,61
+Food and beverages,5,62
+Energy,1,1
+Energy,1,2
+Energy,1,3
+Energy,1,4
+Energy,1,5
+Energy,1,6
+Energy,1,7
+Energy,1,8
+Energy,1,9
+Energy,1,10
+Energy,1,11
+Energy,1,12
+Energy,2,13
+Energy,2,14
+Energy,2,15
+Energy,2,16
+Energy,2,17
+Energy,2,18
+Energy,2,19
+Energy,2,20
+Energy,2,21
+Energy,2,22
+Energy,2,23
+Energy,2,24
+Energy,2,25
+Energy,2,26
+Energy,3,27
+Energy,3,28
+Energy,3,29
+Energy,3,30
+Energy,3,31
+Energy,3,32
+Energy,3,33
+Energy,3,34
+Energy,4,35
+Energy,4,36
+Energy,4,37
+Energy,4,38
+Energy,4,39
+Energy,4,40
+Energy,4,41
+Energy,4,42
+Energy,4,43
+Energy,5,44
+Energy,5,45
+Energy,5,46
+Energy,5,47
+Energy,5,48
+Energy,5,49
+Energy,5,50
+Energy,5,51
+Energy,5,52
+Energy,5,53
+Energy,5,54
+Energy,6,55
+Energy,7,56
+Energy,7,57
+Energy,7,58
+Energy,7,59
+Energy,7,60
+Energy,7,61
+Energy,9,62
+Clothing and footwear,1,1
+Clothing and footwear,1,2
+Clothing and footwear,1,3
+Clothing and footwear,1,4
+Clothing and footwear,1,5
+Clothing and footwear,1,6
+Clothing and footwear,2,7
+Clothing and footwear,2,8
+Clothing and footwear,2,9
+Clothing and footwear,2,10
+Clothing and footwear,2,11
+Clothing and footwear,2,12
+Clothing and footwear,2,13
+Clothing and footwear,2,14
+Clothing and footwear,2,15
+Clothing and footwear,2,16
+Clothing and footwear,2,17
+Clothing and footwear,3,18
+Clothing and footwear,3,19
+Clothing and footwear,3,20
+Clothing and footwear,3,21
+Clothing and footwear,3,22
+Clothing and footwear,3,23
+Clothing and footwear,3,24
+Clothing and footwear,3,25
+Clothing and footwear,3,26
+Clothing and footwear,3,27
+Clothing and footwear,4,28
+Clothing and footwear,4,29
+Clothing and footwear,4,30
+Clothing and footwear,4,31
+Clothing and footwear,4,32
+Clothing and footwear,4,33
+Clothing and footwear,4,34
+Clothing and footwear,5,35
+Clothing and footwear,5,36
+Clothing and footwear,5,37
+Clothing and footwear,5,38
+Clothing and footwear,5,39
+Clothing and footwear,5,40
+Clothing and footwear,5,41
+Clothing and footwear,5,42
+Clothing and footwear,5,43
+Clothing and footwear,5,44
+Clothing and footwear,6,45
+Clothing and footwear,6,46
+Clothing and footwear,6,47
+Clothing and footwear,6,48
+Clothing and footwear,6,49
+Clothing and footwear,7,50
+Clothing and footwear,7,51
+Clothing and footwear,7,52
+Clothing and footwear,7,53
+Clothing and footwear,7,54
+Clothing and footwear,7,55
+Clothing and footwear,8,56
+Clothing and footwear,8,57
+Clothing and footwear,8,58
+Clothing and footwear,10,59
+Clothing and footwear,10,60
+Clothing and footwear,11,61
+Clothing and footwear,11,62
+Health,1,1
+Health,1,2
+Health,1,3
+Health,1,4
+Health,2,5
+Health,2,6
+Health,2,7
+Health,2,8
+Health,2,9
+Health,3,10
+Health,3,11
+Health,3,12
+Health,3,13
+Health,3,14
+Health,3,15
+Health,3,16
+Health,3,17
+Health,3,18
+Health,4,19
+Health,4,20
+Health,4,21
+Health,4,22
+Health,4,23
+Health,4,24
+Health,4,25
+Health,4,26
+Health,5,27
+Health,5,28
+Health,5,29
+Health,5,30
+Health,5,31
+Health,5,32
+Health,5,33
+Health,5,34
+Health,6,35
+Health,6,36
+Health,6,37
+Health,6,38
+Health,6,39
+Health,6,40
+Health,6,41
+Health,6,42
+Health,6,43
+Health,6,44
+Health,6,45
+Health,6,46
+Health,7,47
+Health,8,48
+Health,8,49
+Health,8,50
+Health,8,51
+Health,8,52
+Health,8,53
+Health,8,54
+Health,9,55
+Health,9,56
+Health,9,57
+Health,9,58
+Health,10,59
+Health,10,60
+Health,10,61
+Health,11,62
+Water,1,1
+Water,1,2
+Water,1,3
+Water,1,4
+Water,1,5
+Water,1,6
+Water,2,7
+Water,2,8
+Water,2,9
+Water,2,10
+Water,3,11
+Water,3,12
+Water,3,13
+Water,3,14
+Water,3,15
+Water,3,16
+Water,3,17
+Water,3,18
+Water,3,19
+Water,3,20
+Water,4,21
+Water,4,22
+Water,4,23
+Water,4,24
+Water,5,25
+Water,5,26
+Water,5,27
+Water,6,28
+Water,6,29
+Water,6,30
+Water,6,31
+Water,7,32
+Water,7,33
+Water,7,34
+Water,7,35
+Water,7,36
+Water,7,37
+Water,7,38
+Water,8,39
+Water,8,40
+Water,8,41
+Water,8,42
+Water,8,43
+Water,8,44
+Water,8,45
+Water,8,46
+Water,9,47
+Water,9,48
+Water,9,49
+Water,9,50
+Water,9,51
+Water,9,52
+Water,9,53
+Water,9,54
+Water,9,55
+Water,10,56
+Water,10,57
+Water,10,58
+Water,10,59
+Water,11,60
+Water,11,61
+Water,11,62
+Other goods and services,3,1
+Other goods and services,3,2
+Other goods and services,3,3
+Other goods and services,3,4
+Other goods and services,4,5
+Other goods and services,4,6
+Other goods and services,4,7
+Other goods and services,4,8
+Other goods and services,4,9
+Other goods and services,4,10
+Other goods and services,4,11
+Other goods and services,5,12
+Other goods and services,5,13
+Other goods and services,5,14
+Other goods and services,5,15
+Other goods and services,5,16
+Other goods and services,5,17
+Other goods and services,5,18
+Other goods and services,5,19
+Other goods and services,5,20
+Other goods and services,5,21
+Other goods and services,5,22
+Other goods and services,6,23
+Other goods and services,6,24
+Other goods and services,6,25
+Other goods and services,6,26
+Other goods and services,6,27
+Other goods and services,6,28
+Other goods and services,6,29
+Other goods and services,6,30
+Other goods and services,6,31
+Other goods and services,6,32
+Other goods and services,6,33
+Other goods and services,6,34
+Other goods and services,7,35
+Other goods and services,7,36
+Other goods and services,7,37
+Other goods and services,7,38
+Other goods and services,7,39
+Other goods and services,7,40
+Other goods and services,7,41
+Other goods and services,7,42
+Other goods and services,7,43
+Other goods and services,7,44
+Other goods and services,7,45
+Other goods and services,8,46
+Other goods and services,8,47
+Other goods and services,8,48
+Other goods and services,8,49
+Other goods and services,8,50
+Other goods and services,8,51
+Other goods and services,8,52
+Other goods and services,8,53
+Other goods and services,8,54
+Other goods and services,8,55
+Other goods and services,8,56
+Other goods and services,8,57
+Other goods and services,9,58
+Other goods and services,9,59
+Other goods and services,9,60
+Other goods and services,9,61
+Other goods and services,9,62
+Education,1,1
+Education,1,2
+Education,1,3
+Education,1,4
+Education,2,5
+Education,2,6
+Education,2,7
+Education,2,8
+Education,3,9
+Education,4,10
+Education,4,11
+Education,4,12
+Education,4,13
+Education,4,14
+Education,4,15
+Education,4,16
+Education,4,17
+Education,5,18
+Education,5,19
+Education,5,20
+Education,5,21
+Education,5,22
+Education,5,23
+Education,5,24
+Education,6,25
+Education,6,26
+Education,6,27
+Education,6,28
+Education,6,29
+Education,7,30
+Education,7,31
+Education,7,32
+Education,7,33
+Education,7,34
+Education,7,35
+Education,7,36
+Education,7,37
+Education,7,38
+Education,7,39
+Education,8,40
+Education,8,41
+Education,8,42
+Education,8,43
+Education,8,44
+Education,8,45
+Education,9,46
+Education,9,47
+Education,9,48
+Education,9,49
+Education,9,50
+Education,10,51
+Education,10,52
+Education,10,53
+Education,10,54
+Education,10,55
+Education,10,56
+Education,10,57
+Education,11,58
+Education,11,59
+Education,11,60
+Education,11,61
+Education,11,62
+Housing,2,1
+Housing,2,2
+Housing,2,3
+Housing,2,4
+Housing,3,5
+Housing,3,6
+Housing,3,7
+Housing,3,8
+Housing,3,9
+Housing,3,10
+Housing,4,11
+Housing,4,12
+Housing,4,13
+Housing,4,14
+Housing,4,15
+Housing,4,16
+Housing,4,17
+Housing,4,18
+Housing,4,19
+Housing,4,20
+Housing,4,21
+Housing,5,22
+Housing,5,23
+Housing,5,24
+Housing,5,25
+Housing,5,26
+Housing,5,27
+Housing,5,28
+Housing,5,29
+Housing,5,30
+Housing,5,31
+Housing,5,32
+Housing,6,33
+Housing,7,34
+Housing,7,35
+Housing,7,36
+Housing,7,37
+Housing,7,38
+Housing,7,39
+Housing,8,40
+Housing,8,41
+Housing,8,42
+Housing,8,43
+Housing,8,44
+Housing,9,45
+Housing,9,46
+Housing,9,47
+Housing,9,48
+Housing,9,49
+Housing,9,50
+Housing,10,51
+Housing,10,52
+Housing,10,53
+Housing,10,54
+Housing,10,55
+Housing,10,56
+Housing,11,57
+Housing,11,58
+Housing,11,59
+Housing,11,60
+Housing,11,61
+Housing,11,62
+Communication (ICT),4,1
+Communication (ICT),4,2
+Communication (ICT),4,3
+Communication (ICT),5,4
+Communication (ICT),5,5
+Communication (ICT),5,6
+Communication (ICT),5,7
+Communication (ICT),5,8
+Communication (ICT),5,9
+Communication (ICT),5,10
+Communication (ICT),5,11
+Communication (ICT),5,12
+Communication (ICT),6,13
+Communication (ICT),6,14
+Communication (ICT),6,15
+Communication (ICT),6,16
+Communication (ICT),6,17
+Communication (ICT),6,18
+Communication (ICT),6,19
+Communication (ICT),6,20
+Communication (ICT),6,21
+Communication (ICT),6,22
+Communication (ICT),6,23
+Communication (ICT),7,24
+Communication (ICT),7,25
+Communication (ICT),7,26
+Communication (ICT),7,27
+Communication (ICT),7,28
+Communication (ICT),7,29
+Communication (ICT),7,30
+Communication (ICT),7,31
+Communication (ICT),8,32
+Communication (ICT),8,33
+Communication (ICT),8,34
+Communication (ICT),8,35
+Communication (ICT),9,36
+Communication (ICT),9,37
+Communication (ICT),9,38
+Communication (ICT),9,39
+Communication (ICT),9,40
+Communication (ICT),9,41
+Communication (ICT),9,42
+Communication (ICT),9,43
+Communication (ICT),9,44
+Communication (ICT),9,45
+Communication (ICT),9,46
+Communication (ICT),10,47
+Communication (ICT),10,48
+Communication (ICT),10,49
+Communication (ICT),10,50
+Communication (ICT),10,51
+Communication (ICT),10,52
+Communication (ICT),10,53
+Communication (ICT),10,54
+Communication (ICT),10,55
+Communication (ICT),10,56
+Communication (ICT),10,57
+Communication (ICT),10,58
+Communication (ICT),11,59
+Communication (ICT),11,60
+Communication (ICT),11,61
+Communication (ICT),11,62
+Transport,2,1
+Transport,2,2
+Transport,6,3
+Transport,6,4
+Transport,7,5
+Transport,7,6
+Transport,8,7
+Transport,8,8
+Transport,8,9
+Transport,8,10
+Transport,8,11
+Transport,8,12
+Transport,8,13
+Transport,8,14
+Transport,8,15
+Transport,8,16
+Transport,9,17
+Transport,9,18
+Transport,9,19
+Transport,9,20
+Transport,9,21
+Transport,9,22
+Transport,9,23
+Transport,9,24
+Transport,9,25
+Transport,9,26
+Transport,9,27
+Transport,9,28
+Transport,9,29
+Transport,9,30
+Transport,9,31
+Transport,9,32
+Transport,9,33
+Transport,10,34
+Transport,10,35
+Transport,10,36
+Transport,10,37
+Transport,10,38
+Transport,10,39
+Transport,10,40
+Transport,10,41
+Transport,10,42
+Transport,10,43
+Transport,10,44
+Transport,10,45
+Transport,11,46
+Transport,11,47
+Transport,11,48
+Transport,11,49
+Transport,11,50
+Transport,11,51
+Transport,11,52
+Transport,11,53
+Transport,11,54
+Transport,11,55
+Transport,11,56
+Transport,11,57
+Transport,11,58
+Transport,11,59
+Transport,11,60
+Transport,11,61
+Transport,11,62
+Financial services,1,1
+Financial services,1,2
+Financial services,3,3
+Financial services,4,4
+Financial services,5,5
+Financial services,5,6
+Financial services,7,7
+Financial services,7,8
+Financial services,7,9
+Financial services,7,10
+Financial services,7,11
+Financial services,8,12
+Financial services,8,13
+Financial services,8,14
+Financial services,8,15
+Financial services,8,16
+Financial services,8,17
+Financial services,9,18
+Financial services,9,19
+Financial services,9,20
+Financial services,9,21
+Financial services,9,22
+Financial services,9,23
+Financial services,9,24
+Financial services,9,25
+Financial services,10,26
+Financial services,10,27
+Financial services,10,28
+Financial services,10,29
+Financial services,10,30
+Financial services,10,31
+Financial services,10,32
+Financial services,10,33
+Financial services,10,34
+Financial services,10,35
+Financial services,10,36
+Financial services,10,37
+Financial services,10,38
+Financial services,10,39
+Financial services,10,40
+Financial services,10,41
+Financial services,11,42
+Financial services,11,43
+Financial services,11,44
+Financial services,11,45
+Financial services,11,46
+Financial services,11,47
+Financial services,11,48
+Financial services,11,49
+Financial services,11,50
+Financial services,11,51
+Financial services,11,52
+Financial services,11,53
+Financial services,11,54
+Financial services,11,55
+Financial services,11,56
+Financial services,11,57
+Financial services,11,58
+Financial services,11,59
+Financial services,11,60
+Financial services,11,61
+Financial services,11,62

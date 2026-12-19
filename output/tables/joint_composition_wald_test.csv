@@ -1,0 +1,2 @@
+test,n_eq_obs,countries,n_categories,wald_chi2,df,p,n_country_intervals
+Joint GDP response of seven category-to-food log ratios,1904,136,7,15.676869912328614,7,0.028238172765216462,272

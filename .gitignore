@@ -1,0 +1,21 @@
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+Thumbs.db
+.env
+
+# Local replication outputs
+output/analysis/
+output/checks/
+output/replication/
+
+# Provider files requiring local access
+data/raw/*
+!data/raw/P_Data_Extract_From_ICP_2017.xlsx
+!data/raw/P_Data_Extract_From_ICP_2021.xlsx
+!data/raw/README.md

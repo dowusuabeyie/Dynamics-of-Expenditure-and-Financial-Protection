@@ -1,0 +1,39 @@
+period,region,path,n,total,percent
+2011-2017,East Asia and Pacific,A Diversification and saving,3,15,20.0
+2011-2017,East Asia and Pacific,C Saving without diversification,5,15,33.333333333333336
+2011-2017,East Asia and Pacific,D Neither threshold crossed,7,15,46.666666666666664
+2011-2017,Europe and Central Asia,A Diversification and saving,12,42,28.571428571428573
+2011-2017,Europe and Central Asia,B Diversification without saving,6,42,14.285714285714286
+2011-2017,Europe and Central Asia,C Saving without diversification,16,42,38.095238095238095
+2011-2017,Europe and Central Asia,D Neither threshold crossed,8,42,19.047619047619047
+2011-2017,Latin America and Caribbean,A Diversification and saving,2,16,12.5
+2011-2017,Latin America and Caribbean,B Diversification without saving,3,16,18.75
+2011-2017,Latin America and Caribbean,C Saving without diversification,1,16,6.25
+2011-2017,Latin America and Caribbean,D Neither threshold crossed,10,16,62.5
+2011-2017,North America,A Diversification and saving,1,2,50.0
+2011-2017,North America,C Saving without diversification,1,2,50.0
+2011-2017,South Asia,A Diversification and saving,1,5,20.0
+2011-2017,South Asia,C Saving without diversification,2,5,40.0
+2011-2017,South Asia,D Neither threshold crossed,2,5,40.0
+2011-2017,Sub-Saharan Africa,A Diversification and saving,1,30,3.3333333333333335
+2011-2017,Sub-Saharan Africa,B Diversification without saving,4,30,13.333333333333334
+2011-2017,Sub-Saharan Africa,C Saving without diversification,1,30,3.3333333333333335
+2011-2017,Sub-Saharan Africa,D Neither threshold crossed,24,30,80.0
+2017-2021,East Asia and Pacific,C Saving without diversification,8,14,57.142857142857146
+2017-2021,East Asia and Pacific,D Neither threshold crossed,6,14,42.857142857142854
+2017-2021,Europe and Central Asia,A Diversification and saving,4,40,10.0
+2017-2021,Europe and Central Asia,B Diversification without saving,4,40,10.0
+2017-2021,Europe and Central Asia,C Saving without diversification,20,40,50.0
+2017-2021,Europe and Central Asia,D Neither threshold crossed,12,40,30.0
+2017-2021,Latin America and Caribbean,A Diversification and saving,1,14,7.142857142857143
+2017-2021,Latin America and Caribbean,B Diversification without saving,1,14,7.142857142857143
+2017-2021,Latin America and Caribbean,C Saving without diversification,4,14,28.571428571428573
+2017-2021,Latin America and Caribbean,D Neither threshold crossed,8,14,57.142857142857146
+2017-2021,North America,B Diversification without saving,1,2,50.0
+2017-2021,North America,D Neither threshold crossed,1,2,50.0
+2017-2021,South Asia,C Saving without diversification,1,5,20.0
+2017-2021,South Asia,D Neither threshold crossed,4,5,80.0
+2017-2021,Sub-Saharan Africa,A Diversification and saving,1,24,4.166666666666667
+2017-2021,Sub-Saharan Africa,B Diversification without saving,4,24,16.666666666666668
+2017-2021,Sub-Saharan Africa,C Saving without diversification,4,24,16.666666666666668
+2017-2021,Sub-Saharan Africa,D Neither threshold crossed,15,24,62.5

@@ -1,0 +1,97 @@
+region,region_code,period,category,share_start_pct,share_end_pct,change_pp,n_economies
+Sub-Saharan Africa,SSA,2011–2017,Food and non-alcoholic beverages,45.05765900,45.33325656,+0.27559756,45
+Sub-Saharan Africa,SSA,2011–2017,Alcohol and tobacco,4.27992484,4.21505393,-0.06487091,45
+Sub-Saharan Africa,SSA,2011–2017,Clothing and footwear,4.76774121,4.74848788,-0.01925333,45
+Sub-Saharan Africa,SSA,2011–2017,Furnishings and household equipment,5.29731621,4.88919218,-0.40812403,45
+Sub-Saharan Africa,SSA,2011–2017,Transport,7.56013957,7.84233336,+0.28219380,45
+Sub-Saharan Africa,SSA,2011–2017,Communication,4.05923216,3.89703777,-0.16219439,45
+Sub-Saharan Africa,SSA,2011–2017,Restaurants and hotels,3.30395627,3.22011367,-0.08384260,45
+Sub-Saharan Africa,SSA,2011–2017,Other consumption (residual),25.67403075,25.85452466,+0.18049391,45
+Sub-Saharan Africa,SSA,2017–2021,Food and non-alcoholic beverages,41.82837795,41.62019417,-0.20818378,45
+Sub-Saharan Africa,SSA,2017–2021,Alcohol and tobacco,3.71669196,3.47263884,-0.24405312,45
+Sub-Saharan Africa,SSA,2017–2021,Clothing and footwear,4.59680283,4.50339421,-0.09340862,45
+Sub-Saharan Africa,SSA,2017–2021,Furnishings and household equipment,4.80958234,4.79717989,-0.01240245,45
+Sub-Saharan Africa,SSA,2017–2021,Transport,8.14207057,8.60957015,+0.46749959,45
+Sub-Saharan Africa,SSA,2017–2021,Communication,3.90681016,3.77493335,-0.13187681,45
+Sub-Saharan Africa,SSA,2017–2021,Restaurants and hotels,4.45511035,4.26472533,-0.19038502,45
+Sub-Saharan Africa,SSA,2017–2021,Other consumption (residual),28.54455384,28.95736406,+0.41281022,45
+South Asia,SA,2011–2017,Food and non-alcoholic beverages,39.60384424,36.79015104,-2.81369320,7
+South Asia,SA,2011–2017,Alcohol and tobacco,2.73702949,2.30533402,-0.43169547,7
+South Asia,SA,2011–2017,Clothing and footwear,5.23506125,5.75216540,+0.51710415,7
+South Asia,SA,2011–2017,Furnishings and household equipment,3.16369662,3.48219595,+0.31849933,7
+South Asia,SA,2011–2017,Transport,9.09032341,10.31389090,+1.22356749,7
+South Asia,SA,2011–2017,Communication,2.73974961,2.41102260,-0.32872701,7
+South Asia,SA,2011–2017,Restaurants and hotels,2.14511024,3.36891189,+1.22380166,7
+South Asia,SA,2011–2017,Other consumption (residual),35.28518514,35.57632821,+0.29114307,7
+South Asia,SA,2017–2021,Food and non-alcoholic beverages,38.13570393,39.21715437,+1.08145044,7
+South Asia,SA,2017–2021,Alcohol and tobacco,2.34303910,2.54267576,+0.19963666,7
+South Asia,SA,2017–2021,Clothing and footwear,6.28738971,5.11053117,-1.17685854,7
+South Asia,SA,2017–2021,Furnishings and household equipment,3.68219320,3.37843338,-0.30375983,7
+South Asia,SA,2017–2021,Transport,10.16142101,9.23735208,-0.92406893,7
+South Asia,SA,2017–2021,Communication,2.55556957,2.97817301,+0.42260344,7
+South Asia,SA,2017–2021,Restaurants and hotels,3.49062019,2.71654476,-0.77407543,7
+South Asia,SA,2017–2021,Other consumption (residual),33.34406329,34.81913546,+1.47507217,7
+East Asia and Pacific,EAP,2011–2017,Food and non-alcoholic beverages,24.82880490,24.14606952,-0.68273538,17
+East Asia and Pacific,EAP,2011–2017,Alcohol and tobacco,3.67550488,4.31190083,+0.63639595,17
+East Asia and Pacific,EAP,2011–2017,Clothing and footwear,3.97986949,3.80003483,-0.17983466,17
+East Asia and Pacific,EAP,2011–2017,Furnishings and household equipment,4.73453923,4.59762860,-0.13691063,17
+East Asia and Pacific,EAP,2011–2017,Transport,11.89918209,11.53318128,-0.36600081,17
+East Asia and Pacific,EAP,2011–2017,Communication,3.45352660,3.32939244,-0.12413415,17
+East Asia and Pacific,EAP,2011–2017,Restaurants and hotels,6.84188217,7.02195749,+0.18007532,17
+East Asia and Pacific,EAP,2011–2017,Other consumption (residual),40.58669064,41.25983500,+0.67314436,17
+East Asia and Pacific,EAP,2017–2021,Food and non-alcoholic beverages,23.58982049,25.07904086,+1.48922037,17
+East Asia and Pacific,EAP,2017–2021,Alcohol and tobacco,4.23100980,4.49147026,+0.26046045,17
+East Asia and Pacific,EAP,2017–2021,Clothing and footwear,3.62393969,3.39351903,-0.23042066,17
+East Asia and Pacific,EAP,2017–2021,Furnishings and household equipment,4.56732879,4.68197021,+0.11464141,17
+East Asia and Pacific,EAP,2017–2021,Transport,10.79618180,9.41484780,-1.38133401,17
+East Asia and Pacific,EAP,2017–2021,Communication,3.56301157,3.72969967,+0.16668811,17
+East Asia and Pacific,EAP,2017–2021,Restaurants and hotels,7.67363521,5.94424137,-1.72939384,17
+East Asia and Pacific,EAP,2017–2021,Other consumption (residual),41.95507263,43.26521080,+1.31013817,17
+Europe and Central Asia,ECA,2011–2017,Food and non-alcoholic beverages,21.89139180,20.84199239,-1.04939940,45
+Europe and Central Asia,ECA,2011–2017,Alcohol and tobacco,5.23068746,5.21156319,-0.01912427,45
+Europe and Central Asia,ECA,2011–2017,Clothing and footwear,4.97583405,5.03260009,+0.05676604,45
+Europe and Central Asia,ECA,2011–2017,Furnishings and household equipment,5.28781705,5.32132144,+0.03350439,45
+Europe and Central Asia,ECA,2011–2017,Transport,12.01923247,11.81180845,-0.20742402,45
+Europe and Central Asia,ECA,2011–2017,Communication,3.52303700,3.14005150,-0.38298550,45
+Europe and Central Asia,ECA,2011–2017,Restaurants and hotels,6.64780656,7.81212268,+1.16431612,45
+Europe and Central Asia,ECA,2011–2017,Other consumption (residual),40.42419361,40.82854025,+0.40434664,45
+Europe and Central Asia,ECA,2017–2021,Food and non-alcoholic beverages,20.68718291,21.37786693,+0.69068401,45
+Europe and Central Asia,ECA,2017–2021,Alcohol and tobacco,5.20709314,5.29848039,+0.09138725,45
+Europe and Central Asia,ECA,2017–2021,Clothing and footwear,5.02235697,4.83545405,-0.18690293,45
+Europe and Central Asia,ECA,2017–2021,Furnishings and household equipment,5.32573797,5.73569350,+0.40995554,45
+Europe and Central Asia,ECA,2017–2021,Transport,11.89130761,10.96612313,-0.92518448,45
+Europe and Central Asia,ECA,2017–2021,Communication,3.13168989,3.05246932,-0.07922058,45
+Europe and Central Asia,ECA,2017–2021,Restaurants and hotels,7.86651894,6.43366975,-1.43284919,45
+Europe and Central Asia,ECA,2017–2021,Other consumption (residual),40.86811257,42.30024294,+1.43213037,45
+Latin America and Caribbean,LAC,2011–2017,Food and non-alcoholic beverages,22.40219643,22.41391196,+0.01171553,29
+Latin America and Caribbean,LAC,2011–2017,Alcohol and tobacco,2.24043427,2.49202097,+0.25158670,29
+Latin America and Caribbean,LAC,2011–2017,Clothing and footwear,4.48847525,4.27494402,-0.21353123,29
+Latin America and Caribbean,LAC,2011–2017,Furnishings and household equipment,6.25577858,6.10754189,-0.14823670,29
+Latin America and Caribbean,LAC,2011–2017,Transport,13.88470434,13.99783631,+0.11313198,29
+Latin America and Caribbean,LAC,2011–2017,Communication,4.49600009,4.40072902,-0.09527107,29
+Latin America and Caribbean,LAC,2011–2017,Restaurants and hotels,5.72159350,6.31671643,+0.59512293,29
+Latin America and Caribbean,LAC,2011–2017,Other consumption (residual),40.51081755,39.99629940,-0.51451814,29
+Latin America and Caribbean,LAC,2017–2021,Food and non-alcoholic beverages,22.97419789,24.18285564,+1.20865775,29
+Latin America and Caribbean,LAC,2017–2021,Alcohol and tobacco,2.65917489,2.86341184,+0.20423694,29
+Latin America and Caribbean,LAC,2017–2021,Clothing and footwear,4.09869117,3.90532035,-0.19337081,29
+Latin America and Caribbean,LAC,2017–2021,Furnishings and household equipment,5.95568451,6.30636553,+0.35068102,29
+Latin America and Caribbean,LAC,2017–2021,Transport,13.70703950,11.60503471,-2.10200479,29
+Latin America and Caribbean,LAC,2017–2021,Communication,4.78925055,4.83384069,+0.04459013,29
+Latin America and Caribbean,LAC,2017–2021,Restaurants and hotels,6.80623674,5.89825547,-0.90798127,29
+Latin America and Caribbean,LAC,2017–2021,Other consumption (residual),39.00972475,40.40491578,+1.39519102,29
+North America,NA,2011–2017,Food and non-alcoholic beverages,8.61218182,8.98226227,+0.37008045,3
+North America,NA,2011–2017,Alcohol and tobacco,2.76893644,3.01656526,+0.24762882,3
+North America,NA,2011–2017,Clothing and footwear,3.18860576,2.96199676,-0.22660901,3
+North America,NA,2011–2017,Furnishings and household equipment,4.29425816,4.20199000,-0.09226816,3
+North America,NA,2011–2017,Transport,10.77204613,10.97958740,+0.20754127,3
+North America,NA,2011–2017,Communication,2.84800280,2.62553500,-0.22246780,3
+North America,NA,2011–2017,Restaurants and hotels,8.42091275,9.50300922,+1.08209647,3
+North America,NA,2011–2017,Other consumption (residual),59.09505614,57.72905410,-1.36600204,3
+North America,NA,2017–2021,Food and non-alcoholic beverages,8.57963477,8.22941487,-0.35021990,3
+North America,NA,2017–2021,Alcohol and tobacco,2.51343945,2.56741784,+0.05397838,3
+North America,NA,2017–2021,Clothing and footwear,3.12193181,3.06855078,-0.05338103,3
+North America,NA,2017–2021,Furnishings and household equipment,4.91077742,4.59268308,-0.31809434,3
+North America,NA,2017–2021,Transport,10.71058476,9.82883235,-0.88175241,3
+North America,NA,2017–2021,Communication,2.66494457,2.69289516,+0.02795059,3
+North America,NA,2017–2021,Restaurants and hotels,9.35801717,5.39493956,-3.96307761,3
+North America,NA,2017–2021,Other consumption (residual),58.14067005,63.62526636,+5.48459632,3

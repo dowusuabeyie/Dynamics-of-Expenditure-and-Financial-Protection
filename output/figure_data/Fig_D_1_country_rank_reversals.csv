@@ -1,0 +1,293 @@
+country_code,country_name,region_code,region_name,period,reversed_pairs,n_pairs,share_orderings_reversed
+ABW,Aruba,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+AGO,Angola,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+ALB,Albania,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+ARM,Armenia,ECA,Europe and Central Asia,2011–2017,4,21,0.19047619
+ATG,Antigua and Barbuda,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+AUS,Australia,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+AUT,Austria,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+AZE,Azerbaijan,ECA,Europe and Central Asia,2011–2017,2,21,0.0952380952
+BDI,Burundi,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+BEL,Belgium,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+BEN,Benin,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+BFA,Burkina Faso,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+BGD,Bangladesh,SA,South Asia,2011–2017,0,21,0.0
+BGR,Bulgaria,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+BIH,Bosnia and Herzegovina,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+BLR,Belarus,ECA,Europe and Central Asia,2011–2017,2,21,0.0952380952
+BLZ,Belize,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+BMU,Bermuda,NA,North America,2011–2017,3,21,0.142857143
+BOL,Bolivia,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+BRA,Brazil,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+BRN,Brunei Darussalam,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+BTN,Bhutan,SA,South Asia,2011–2017,3,21,0.142857143
+BWA,Botswana,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+CAF,Central African Republic,SSA,Sub-Saharan Africa,2011–2017,3,21,0.142857143
+CAN,Canada,NA,North America,2011–2017,0,21,0.0
+CHE,Switzerland,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+CHL,Chile,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+CHN,China,EAP,East Asia and Pacific,2011–2017,2,21,0.0952380952
+CIV,Côte d'Ivoire,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+CMR,Cameroon,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+COD,"Congo, Dem. Rep.",SSA,Sub-Saharan Africa,2011–2017,6,21,0.285714286
+COG,"Congo, Rep.",SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+COL,Colombia,LAC,Latin America and Caribbean,2011–2017,2,21,0.0952380952
+COM,Comoros,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+CPV,Cabo Verde,SSA,Sub-Saharan Africa,2011–2017,9,21,0.428571429
+CRI,Costa Rica,LAC,Latin America and Caribbean,2011–2017,2,21,0.0952380952
+CUW,Curaçao,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+CYM,Cayman Islands,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+CYP,Cyprus,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+CZE,Czech Republic,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+DEU,Germany,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+DMA,Dominica,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+DNK,Denmark,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+DOM,Dominican Republic,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+ECU,Ecuador,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+ESP,Spain,ECA,Europe and Central Asia,2011–2017,2,21,0.0952380952
+EST,Estonia,ECA,Europe and Central Asia,2011–2017,2,21,0.0952380952
+ETH,Ethiopia,SSA,Sub-Saharan Africa,2011–2017,7,21,0.333333333
+FIN,Finland,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+FJI,Fiji,EAP,East Asia and Pacific,2011–2017,1,21,0.0476190476
+FRA,France,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+GAB,Gabon,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+GBR,United Kingdom,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+GEO,Georgia,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+GHA,Ghana,SSA,Sub-Saharan Africa,2011–2017,3,21,0.142857143
+GIN,Guinea,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+GMB,"Gambia, The",SSA,Sub-Saharan Africa,2011–2017,6,21,0.285714286
+GNB,Guinea-Bissau,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+GNQ,Equatorial Guinea,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+GRC,Greece,ECA,Europe and Central Asia,2011–2017,3,21,0.142857143
+GRD,Grenada,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+HKG,"Hong Kong SAR, China",EAP,East Asia and Pacific,2011–2017,0,21,0.0
+HND,Honduras,LAC,Latin America and Caribbean,2011–2017,2,21,0.0952380952
+HRV,Croatia,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+HUN,Hungary,ECA,Europe and Central Asia,2011–2017,2,21,0.0952380952
+IDN,Indonesia,EAP,East Asia and Pacific,2011–2017,1,21,0.0476190476
+IND,India,SA,South Asia,2011–2017,0,21,0.0
+IRL,Ireland,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+ISL,Iceland,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+ITA,Italy,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+JAM,Jamaica,LAC,Latin America and Caribbean,2011–2017,2,21,0.0952380952
+JPN,Japan,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+KAZ,Kazakhstan,ECA,Europe and Central Asia,2011–2017,3,21,0.142857143
+KEN,Kenya,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+KGZ,Kyrgyzstan,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+KHM,Cambodia,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+KNA,St. Kitts and Nevis,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+KOR,"Korea, Rep.",EAP,East Asia and Pacific,2011–2017,0,21,0.0
+LAO,Lao PDR,EAP,East Asia and Pacific,2011–2017,3,21,0.142857143
+LBR,Liberia,SSA,Sub-Saharan Africa,2011–2017,2,21,0.0952380952
+LCA,St. Lucia,LAC,Latin America and Caribbean,2011–2017,5,21,0.238095238
+LKA,Sri Lanka,SA,South Asia,2011–2017,2,21,0.0952380952
+LSO,Lesotho,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+LTU,Lithuania,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+LUX,Luxembourg,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+LVA,Latvia,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+MDA,Moldova,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+MDG,Madagascar,SSA,Sub-Saharan Africa,2011–2017,3,21,0.142857143
+MDV,Maldives,SA,South Asia,2011–2017,8,21,0.380952381
+MEX,Mexico,LAC,Latin America and Caribbean,2011–2017,3,21,0.142857143
+MKD,North Macedonia,ECA,Europe and Central Asia,2011–2017,3,21,0.142857143
+MLI,Mali,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+MNE,Montenegro,ECA,Europe and Central Asia,2011–2017,2,21,0.0952380952
+MNG,Mongolia,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+MOZ,Mozambique,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+MRT,Mauritania,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+MUS,Mauritius,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+MWI,Malawi,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+MYS,Malaysia,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+NAM,Namibia,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+NER,Niger,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+NGA,Nigeria,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+NIC,Nicaragua,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+NLD,Netherlands,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+NOR,Norway,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+NPL,Nepal,SA,South Asia,2011–2017,1,21,0.0476190476
+NZL,New Zealand,EAP,East Asia and Pacific,2011–2017,1,21,0.0476190476
+PAK,Pakistan,SA,South Asia,2011–2017,2,21,0.0952380952
+PAN,Panama,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+PER,Peru,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+PHL,Philippines,EAP,East Asia and Pacific,2011–2017,2,21,0.0952380952
+POL,Poland,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+PRT,Portugal,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+PRY,Paraguay,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+ROU,Romania,ECA,Europe and Central Asia,2011–2017,2,21,0.0952380952
+RWA,Rwanda,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+SDN,Sudan,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+SEN,Senegal,SSA,Sub-Saharan Africa,2011–2017,2,21,0.0952380952
+SGP,Singapore,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+SLE,Sierra Leone,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+SLV,El Salvador,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+SRB,Serbia,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+STP,São Tomé and Principe,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+SUR,Suriname,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+SVK,Slovakia,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+SVN,Slovenia,ECA,Europe and Central Asia,2011–2017,4,21,0.19047619
+SWE,Sweden,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+SWZ,Eswatini,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+SYC,Seychelles,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+TCD,Chad,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+TGO,Togo,SSA,Sub-Saharan Africa,2011–2017,2,21,0.0952380952
+THA,Thailand,EAP,East Asia and Pacific,2011–2017,1,21,0.0476190476
+TJK,Tajikistan,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+TTO,Trinidad and Tobago,LAC,Latin America and Caribbean,2011–2017,1,21,0.0476190476
+TUR,Turkey,ECA,Europe and Central Asia,2011–2017,0,21,0.0
+TZA,Tanzania,SSA,Sub-Saharan Africa,2011–2017,4,21,0.19047619
+UGA,Uganda,SSA,Sub-Saharan Africa,2011–2017,3,21,0.142857143
+UKR,Ukraine,ECA,Europe and Central Asia,2011–2017,1,21,0.0476190476
+URY,Uruguay,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+USA,United States,NA,North America,2011–2017,1,21,0.0476190476
+VCT,St. Vincent and the Grenadines,LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+VGB,"Virgin Islands, British",LAC,Latin America and Caribbean,2011–2017,0,21,0.0
+VNM,Vietnam,EAP,East Asia and Pacific,2011–2017,0,21,0.0
+ZAF,South Africa,SSA,Sub-Saharan Africa,2011–2017,1,21,0.0476190476
+ZMB,Zambia,SSA,Sub-Saharan Africa,2011–2017,4,21,0.19047619
+ZWE,Zimbabwe,SSA,Sub-Saharan Africa,2011–2017,0,21,0.0
+ABW,Aruba,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+AGO,Angola,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+ALB,Albania,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+ARM,Armenia,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+ATG,Antigua and Barbuda,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+AUS,Australia,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+AUT,Austria,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+AZE,Azerbaijan,ECA,Europe and Central Asia,2017–2021,3,21,0.142857143
+BDI,Burundi,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+BEL,Belgium,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+BEN,Benin,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+BFA,Burkina Faso,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+BGD,Bangladesh,SA,South Asia,2017–2021,0,21,0.0
+BGR,Bulgaria,ECA,Europe and Central Asia,2017–2021,3,21,0.142857143
+BIH,Bosnia and Herzegovina,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+BLR,Belarus,ECA,Europe and Central Asia,2017–2021,3,21,0.142857143
+BLZ,Belize,LAC,Latin America and Caribbean,2017–2021,2,21,0.0952380952
+BMU,Bermuda,NA,North America,2017–2021,2,21,0.0952380952
+BOL,Bolivia,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+BRA,Brazil,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+BRN,Brunei Darussalam,EAP,East Asia and Pacific,2017–2021,0,21,0.0
+BTN,Bhutan,SA,South Asia,2017–2021,2,21,0.0952380952
+BWA,Botswana,SSA,Sub-Saharan Africa,2017–2021,6,21,0.285714286
+CAF,Central African Republic,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+CAN,Canada,NA,North America,2017–2021,1,21,0.0476190476
+CHE,Switzerland,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+CHL,Chile,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+CHN,China,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+CIV,Côte d'Ivoire,SSA,Sub-Saharan Africa,2017–2021,2,21,0.0952380952
+CMR,Cameroon,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+COD,"Congo, Dem. Rep.",SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+COG,"Congo, Rep.",SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+COL,Colombia,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+COM,Comoros,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+CPV,Cabo Verde,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+CRI,Costa Rica,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+CUW,Curaçao,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+CYM,Cayman Islands,LAC,Latin America and Caribbean,2017–2021,4,21,0.19047619
+CYP,Cyprus,ECA,Europe and Central Asia,2017–2021,3,21,0.142857143
+CZE,Czech Republic,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+DEU,Germany,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+DMA,Dominica,LAC,Latin America and Caribbean,2017–2021,2,21,0.0952380952
+DNK,Denmark,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+DOM,Dominican Republic,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+ECU,Ecuador,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+ESP,Spain,ECA,Europe and Central Asia,2017–2021,3,21,0.142857143
+EST,Estonia,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+ETH,Ethiopia,SSA,Sub-Saharan Africa,2017–2021,7,21,0.333333333
+FIN,Finland,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+FJI,Fiji,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+FRA,France,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+GAB,Gabon,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+GBR,United Kingdom,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+GEO,Georgia,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+GHA,Ghana,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+GIN,Guinea,SSA,Sub-Saharan Africa,2017–2021,4,21,0.19047619
+GMB,"Gambia, The",SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+GNB,Guinea-Bissau,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+GNQ,Equatorial Guinea,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+GRC,Greece,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+GRD,Grenada,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+HKG,"Hong Kong SAR, China",EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+HND,Honduras,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+HRV,Croatia,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+HUN,Hungary,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+IDN,Indonesia,EAP,East Asia and Pacific,2017–2021,0,21,0.0
+IND,India,SA,South Asia,2017–2021,0,21,0.0
+IRL,Ireland,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+ISL,Iceland,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+ITA,Italy,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+JAM,Jamaica,LAC,Latin America and Caribbean,2017–2021,2,21,0.0952380952
+JPN,Japan,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+KAZ,Kazakhstan,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+KEN,Kenya,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+KGZ,Kyrgyzstan,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+KHM,Cambodia,EAP,East Asia and Pacific,2017–2021,0,21,0.0
+KNA,St. Kitts and Nevis,LAC,Latin America and Caribbean,2017–2021,3,21,0.142857143
+KOR,"Korea, Rep.",EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+LAO,Lao PDR,EAP,East Asia and Pacific,2017–2021,4,21,0.19047619
+LBR,Liberia,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+LCA,St. Lucia,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+LKA,Sri Lanka,SA,South Asia,2017–2021,0,21,0.0
+LSO,Lesotho,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+LTU,Lithuania,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+LUX,Luxembourg,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+LVA,Latvia,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+MDA,Moldova,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+MDG,Madagascar,SSA,Sub-Saharan Africa,2017–2021,2,21,0.0952380952
+MDV,Maldives,SA,South Asia,2017–2021,4,21,0.19047619
+MEX,Mexico,LAC,Latin America and Caribbean,2017–2021,2,21,0.0952380952
+MKD,North Macedonia,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+MLI,Mali,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+MNE,Montenegro,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+MNG,Mongolia,EAP,East Asia and Pacific,2017–2021,2,21,0.0952380952
+MOZ,Mozambique,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+MRT,Mauritania,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+MUS,Mauritius,SSA,Sub-Saharan Africa,2017–2021,2,21,0.0952380952
+MWI,Malawi,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+MYS,Malaysia,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+NAM,Namibia,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+NER,Niger,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+NGA,Nigeria,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+NIC,Nicaragua,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+NLD,Netherlands,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+NOR,Norway,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+NPL,Nepal,SA,South Asia,2017–2021,2,21,0.0952380952
+NZL,New Zealand,EAP,East Asia and Pacific,2017–2021,2,21,0.0952380952
+PAK,Pakistan,SA,South Asia,2017–2021,0,21,0.0
+PAN,Panama,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+PER,Peru,LAC,Latin America and Caribbean,2017–2021,2,21,0.0952380952
+PHL,Philippines,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+POL,Poland,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+PRT,Portugal,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+PRY,Paraguay,LAC,Latin America and Caribbean,2017–2021,2,21,0.0952380952
+ROU,Romania,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+RWA,Rwanda,SSA,Sub-Saharan Africa,2017–2021,6,21,0.285714286
+SDN,Sudan,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+SEN,Senegal,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+SGP,Singapore,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+SLE,Sierra Leone,SSA,Sub-Saharan Africa,2017–2021,3,21,0.142857143
+SLV,El Salvador,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+SRB,Serbia,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+STP,São Tomé and Principe,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+SUR,Suriname,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+SVK,Slovakia,ECA,Europe and Central Asia,2017–2021,3,21,0.142857143
+SVN,Slovenia,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+SWE,Sweden,ECA,Europe and Central Asia,2017–2021,2,21,0.0952380952
+SWZ,Eswatini,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+SYC,Seychelles,SSA,Sub-Saharan Africa,2017–2021,2,21,0.0952380952
+TCD,Chad,SSA,Sub-Saharan Africa,2017–2021,1,21,0.0476190476
+TGO,Togo,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+THA,Thailand,EAP,East Asia and Pacific,2017–2021,2,21,0.0952380952
+TJK,Tajikistan,ECA,Europe and Central Asia,2017–2021,1,21,0.0476190476
+TTO,Trinidad and Tobago,LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+TUR,Turkey,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+TZA,Tanzania,SSA,Sub-Saharan Africa,2017–2021,5,21,0.238095238
+UGA,Uganda,SSA,Sub-Saharan Africa,2017–2021,2,21,0.0952380952
+UKR,Ukraine,ECA,Europe and Central Asia,2017–2021,0,21,0.0
+URY,Uruguay,LAC,Latin America and Caribbean,2017–2021,2,21,0.0952380952
+USA,United States,NA,North America,2017–2021,2,21,0.0952380952
+VCT,St. Vincent and the Grenadines,LAC,Latin America and Caribbean,2017–2021,0,21,0.0
+VGB,"Virgin Islands, British",LAC,Latin America and Caribbean,2017–2021,1,21,0.0476190476
+VNM,Vietnam,EAP,East Asia and Pacific,2017–2021,1,21,0.0476190476
+ZAF,South Africa,SSA,Sub-Saharan Africa,2017–2021,2,21,0.0952380952
+ZMB,Zambia,SSA,Sub-Saharan Africa,2017–2021,0,21,0.0
+ZWE,Zimbabwe,SSA,Sub-Saharan Africa,2017–2021,2,21,0.0952380952

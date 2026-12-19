@@ -1,0 +1,13 @@
+region_code,region_name,period,economies,change,ci_low,ci_high
+SSA,Sub-Saharan Africa,2011–2017,45,0.067,-0.03,0.168
+SSA,Sub-Saharan Africa,2017–2021,45,0.126,0.013,0.299
+SA,South Asia,2011–2017,7,0.028,-0.067,0.118
+SA,South Asia,2017–2021,7,0.017,-0.108,0.106
+EAP,East Asia and Pacific,2011–2017,17,0.08,-0.046,0.174
+EAP,East Asia and Pacific,2017–2021,17,0.101,-0.043,0.257
+ECA,Europe and Central Asia,2011–2017,45,-0.04,-0.101,0.012
+ECA,Europe and Central Asia,2017–2021,45,-0.064,-0.112,-0.02
+LAC,Latin America and Caribbean,2011–2017,29,-0.04,-0.24,0.103
+LAC,Latin America and Caribbean,2017–2021,29,-0.013,-0.089,0.063
+NA,North America,2011–2017,3,0.056,,
+NA,North America,2017–2021,3,-0.1,,

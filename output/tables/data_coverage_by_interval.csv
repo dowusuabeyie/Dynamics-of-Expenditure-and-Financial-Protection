@@ -1,0 +1,17 @@
+period,variable,n_obs,countries
+2011–2017,gdp_gr,145,145
+2011–2017,real_cons_gr,121,121
+2011–2017,selfemp_dpp,136,136
+2011–2017,agrshare_dpp,144,144
+2011–2017,urban_dpp,146,146
+2011–2017,gini_start_observed,73,73
+2011–2017,gini_end_observed,68,68
+2011–2017,gini_dpp,103,103
+2017–2021,gdp_gr,145,145
+2017–2021,real_cons_gr,125,125
+2017–2021,selfemp_dpp,136,136
+2017–2021,agrshare_dpp,145,145
+2017–2021,urban_dpp,146,146
+2017–2021,gini_start_observed,68,68
+2017–2021,gini_end_observed,71,71
+2017–2021,gini_dpp,93,93
